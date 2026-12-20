@@ -1,0 +1,9 @@
+1001|tay.b|1797463281962|COMPLETED|PICKUP||0.00|13.75|0.00||1.13|2.48|17.36|Brown Sugar Milk Tea~1~6.75~~Tapioca boba~~D;Corn Sticks~1~7.00~~~Style: Cheesy~F
+1002|kev_r|1797548481991|COMPLETED|PICKUP||0.00|15.00|0.00||1.24|2.25|18.49|Mango Chamoy~2~7.50~~Mango popping boba~~D
+1003|anaya.p|1797632481991|COMPLETED|DELIVERY|2210 Oak Hollow Dr, Austin TX 78745|4.99|15.00|0.00||1.65|3.00|24.64|Blended Tea~1~7.00~Taro+Coconut~Tapioca boba~~D;Cheesy Fries~1~8.00~~~~F
+1004|jmorales22|1797636081992|COMPLETED|PICKUP||0.00|21.50|0.00||1.77|0.00|23.27|Chili Cheese Fries~1~9.00~~~~F;Iced Tea~2~6.25~Peach+Mango~Lychee jelly~Base: Green tea~D
+1005|mkc_88|1797680481992|COMPLETED|PICKUP||0.00|23.25|0.00||1.92|3.49|28.66|Tuna Poke Bowl~1~17.00~~~Base: Rice~F;Iced Creamy Tea~1~6.25~Thai Tea~Tapioca boba~~D
+1006|lena.v|1797699681992|COMPLETED|PICKUP||0.00|12.75|0.00||1.05|2.30|16.10|Butterfly Strawberry Milk~1~6.75~~Strawberry popping boba~~D;Churros~2~3.00~~~~F
+1007|demo|1797721941993|ACTIVE|DELIVERY|418 W Mary St, Austin TX 78704|4.99|46.00|0.00||4.21|6.90|62.10|Iced Creamy Tea~2~6.25~Taro+Matcha~Tapioca boba~~D;Spam Musubi~3~4.00~~~~F;Cheesy Nachos~1~8.00~~~~F;Brown Sugar Milk Tea~2~6.75~~Tapioca boba~~D
+1008|tay.b|1797722061993|ACTIVE|PICKUP||0.00|6.25|0.00||0.52|1.25|8.02|Hot Drink~1~6.25~Lavender~No topping~~D
+1009|kev_r|1797722181993|ACTIVE|PICKUP||0.00|29.25|0.00||2.41|5.27|36.93|Cheesy Dog~2~8.00~~~~F;Mocha Frappé~1~7.75~~Tapioca boba~~D;Banana Dippers~1~5.50~~~Topping: Peanuts~F

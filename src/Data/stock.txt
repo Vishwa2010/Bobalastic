@@ -1,0 +1,32 @@
+Hot Drink|20
+Iced Creamy Tea|20
+Iced Tea|20
+Arnold Palmer|20
+Brown Sugar Milk Tea|20
+Earth Milk Tea|20
+Butterfly Strawberry Milk|20
+Butterfly Mango Lemonade|20
+Blended Tea|20
+Mocha Frappé|20
+Caramel Frappé|20
+Cookie & Vanilla|20
+Strawberry Chamoy|20
+Mango Chamoy|20
+Creamsicle|20
+Ice Cream Float|20
+Cheesy Dog|20
+Chili Cheese Dog|20
+Cheesy Fries|20
+Chili Cheese Fries|20
+Cheesy Nachos|20
+Chili Cheese Nachos|20
+Tofu Poke Bowl|20
+Tuna Poke Bowl|20
+Spam Musubi|20
+Corn Sticks|0
+Avocado Smoothie Bowl|20
+Strawberry Smoothie Bowl|20
+Banana Dippers|20
+Cheesecake Dippers|20
+Churros|20
+Churros Ice Cream|20

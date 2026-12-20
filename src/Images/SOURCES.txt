@@ -1,0 +1,48 @@
+Image sources for the Bobablastic ordering app
+All product photos and the logo come from the Bobablastic Texas pickup-order site:
+https://bobablastic.com/texas2/pickup-order/
+Each file below was downloaded from the URL next to it, then resized to at most 700 px and saved as PNG.
+
+hot-drink.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/hot-drink.jpg
+iced-creamy-tea.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/iced-creamy-tea.jpg
+iced-tea.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/iced-tea.jpg
+arnold-palmer.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/arnold-palmer.png
+brown-sugar-milk-tea.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/brown-sugar-milk-tea.png
+earth-milk-tea.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/Earth-Milk-Tea-1.png
+butterfly-strawberry-milk.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2025/04/Butterfly-Strawberry-Milk.jpg
+butterfly-mango-lemonade.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2025/04/Butterfly-Mango-Lemonade.jpg
+blended-tea.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/blended-drink.jpg
+mocha-frappe.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2025/04/Mocha-Frappe.jpg
+caramel-frappe.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2025/04/Caramel-Frappe.jpg
+cookie-vanilla.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2025/04/Cookie-Vanilla.jpg
+strawberry-chamoy.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/strawberry-chamoy.png
+mango-chamoy.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/mango-chamoy.png
+creamsicle.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/creamsicle.png
+ice-cream-float.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/ice-cream-float.png
+cheesy-dog.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/cheesydog-2.png
+chili-cheese-dog.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/chili-cheese-dog.png
+cheesy-fries.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/cheesy-fries.png
+chili-cheese-fries.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/chili-cheese-fries.png
+cheesy-nachos.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/cheesy-nachos.png
+chili-cheese-nachos.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/chili-cheese-nachos.png
+tofu-poke-bowl.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/tofu-poke-salad.png
+tuna-poke-bowl.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/tuna-poke-salad.png
+spam-musubi.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/spam-scaled.jpg
+corn-sticks.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/corn-sticks.png
+avocado-smoothie-bowl.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/avocado-smoothie-bowl.jpeg
+strawberry-smoothie-bowl.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/strawberry-smoothie-bowl.jpeg
+banana-dippers.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/banana-dippers.png
+cheesecake-dippers.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/cheesecake.png
+churros.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/churros.jpg
+churros-ice-cream.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2025/04/churro-sundae.png
+logo.png  <-  https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/Name-White-2-e1569366709859.png
+
+Images/map/stores.txt: the store list from https://bobablastic.com/allmenus/, positions from the US Census
+geocoder and OpenStreetMap Nominatim.
+Images/map/tiles/*.txt: streets, water and parks around each store, from OpenStreetMap (c) OpenStreetMap
+contributors, ODbL, https://www.openstreetmap.org/copyright.
+Images/map/metro.txt: highways and rivers around Portland and Salem, also from OpenStreetMap.
+Images/map/states.txt: state outlines from Natural Earth (public domain).
+
+Store finder basemap (loaded while the app runs): vector tiles from https://openfreemap.org, painted like its Positron style.
+Data (c) OpenStreetMap contributors, schema (c) OpenMapTiles.

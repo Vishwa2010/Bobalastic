@@ -1,0 +1,8 @@
+*.class
+.DS_Store
+out/
+.idea/
+*.iml
+src/Data/users.txt
+src/Data/points.txt
+src/Data/messages.txt

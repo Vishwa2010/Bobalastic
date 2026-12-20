@@ -1,0 +1,59 @@
+# number|name|street|city|state|zip|latitude|longitude|how close the position is
+2|Cartlandia|8145 SE 82nd Ave|Portland|OR|97266|45.464206|-122.579123|exact
+3|Aloha|18687 SW Tualatin Valley Hwy|Beaverton|OR|97006|45.494154|-122.869803|exact
+4|Beehive|5669 Commercial St SE|Salem|OR|97306|44.872724|-123.024500|exact
+5|The Yard|4106 State St.|Salem|OR|97301|44.927893|-122.980516|exact
+7|Newberg|910 E 1st Street|Newberg|OR|97132|45.300243|-122.970453|exact
+9|Sandy|38424 Pioneer Blvd.|Sandy|OR|97055|45.396914|-122.268077|exact
+11|Happy Valley|13551 SE 145th Ave|Happy Valley|OR|97015|45.424610|-122.515011|exact
+12|Sellwood|7875 SE 13th Ave.|Portland|OR|97202|45.467532|-122.653074|exact
+13|Hawthorne|1080 SE Madison St.|Portland|OR|97214|45.512872|-122.654925|exact
+19|Powell|3582 SE Powell Blvd|Portland|OR|97202|45.496954|-122.626718|exact
+21|Forest Grove|2131 Yew Street|Forest Grove|OR|97116|45.521187|-123.073068|exact
+25|Stark|14465 SE Stark St.|Portland|OR|97233|45.519183|-122.514441|exact
+27|Estacada|380 SW Zobrist St.|Estacada|OR|97023|45.286988|-122.336249|exact
+28|Medford|3050 Crater Lake Hwy.|Medford|OR|97504|42.360805|-122.858963|exact
+34|McMinnville|570 NE Highway 99W|McMinnville|OR|97128|45.223615|-123.193574|exact
+36|Lincoln City|5040 SW Highway 101|Lincoln City|OR|97367|44.928441|-124.014803|exact
+37|Hermiston|240 SW 3rd St|Hermiston|OR|97838|45.839475|-119.293431|exact
+38|Grants Pass|104 NE Morgan Ln|Grants Pass|OR|97526|42.462335|-123.322453|exact
+39|MLK|7339 NE Martin Luther King Jr Blvd|Portland|OR|97211|45.576083|-122.661436|exact
+40|Woodburn 3|1600 Industrial Ave.|Woodburn|OR|97071|45.156025|-122.828342|exact
+42|North Salem|3995 Silverton Rd NE|Salem|OR|97305|44.969353|-122.983652|exact
+43|Lebanon|2055 Primrose St|Lebanon|OR|97355|44.526399|-122.904895|exact
+45|Oregon City|1401 Washington St|Oregon City|OR|97045|45.361504|-122.599998|exact
+46|Silverton|311 N Water St|Silverton|OR|97381|45.006343|-122.784118|exact
+47|Troutdale|151 SW 257th Dr|Troutdale|OR|97060|45.540317|-122.390639|exact
+49|Fairview|22320 NE Halsey St|Fairview|OR|97024|45.535054|-122.433348|exact
+54|Kennewick 3|6481 W Skagit Ave|Kennewick|WA|99336|46.225403|-119.188276|exact
+57|Olympia|135 Cushing St. NW|Olympia|WA|98502|47.045010|-122.924896|exact
+59|Madras|130 SW 5th St|Madras|OR|97741|44.634299|-121.129633|exact
+61|Missouri|2160 State Hwy 248|Branson|MO|65616|36.664848|-93.248695|exact
+63|Independence|240 Monmouth St|Independence|OR|97351|44.851214|-123.186659|exact
+71|Molalla|102 N Molalla Ave|Molalla|OR|97038|45.147672|-122.577167|exact
+76|Eugene|4190 Barger Dr|Eugene|OR|97402|44.084541|-123.167769|exact
+77|West Salem|1233 River Bend Rd NW|Salem|OR|97304|44.968142|-123.062424|exact
+78|Hillsboro 2|320 SE Baseline St|Hillsboro|OR|97123|45.520029|-122.985796|exact
+82|Tillamook|1816 1st St|Tillamook|OR|97141|45.457873|-123.845841|exact
+85|Las Vegas 2|6475 W Charleston Blvd|Las Vegas|NV|89123|36.159030|-115.236448|exact
+87|Florida 2|200 Post Ave SW|Winter Haven|FL|33880|28.005771|-81.728744|exact
+88|Arizona 2|622 E Rte 66|Flagstaff|AZ|86001|35.190212|-111.664941|exact
+92|Astoria|385 11th St|Astoria|OR|97103|46.188488|-123.831844|exact
+93|Redmond|122 SW 5th Street|Redmond|OR|97756|44.276260|-121.173125|exact
+94|Arizona 3|801 W Rte 66|Flagstaff|AZ|86001|35.192290|-111.660474|exact
+97|Prineville 2|1255 NE 3rd St|Prineville|OR|97754|44.303008|-120.833175|exact
+98|Camas|5900 NW Friberg-Strunk St|Camas|WA|98607|45.621879|-122.464995|exact
+101|Tigard 3|9770 SW Shady Ln|Tigard|OR|97223|45.442059|-122.776243|exact
+102|Scappoose|51875 SW Old Portland Rd|Scappoose|OR|97056|45.748283|-122.877772|exact
+103|Friendswood|211 W El Dorado Blvd|Friendswood|TX|77546|29.549762|-95.158778|exact
+104|Las Vegas 3|1300 W Sunset Road|Henderson|NV|89014|36.063788|-115.040341|exact
+108|Texas 2|1835 W. Bay Area Blvd|Webster|TX|77598|29.537578|-95.152921|exact
+109|California 2|730 S Myrtle Ave|Monrovia|CA|91016|34.144620|-118.000875|exact
+111|Las Vegas 5|4300 Meadows Lane|Las Vegas|NV|89107|36.170239|-115.199169|exact
+115|Foster|5205 SE Foster Road|Portland|OR|97206|45.495717|-122.608901|exact
+117|Pasco|6120 Burden Blvd|Pasco|WA|99301|46.270378|-119.170493|exact
+118|Junction City|495 Holly St|Junction City|OR|97448|44.218230|-123.203663|exact
+119|Milwaukie|1925 SE Scott St|Milwaukie|OR|97222|45.446250|-122.642083|exact
+120|Vancouver Station|1817 SE 164th Ave|Vancouver|WA|98683|45.607774|-122.503886|exact
+121|West Linn|1553 11th St|West Linn|OR|97068|45.344532|-122.652514|exact
+122|New Vancouver|2618 NE 138th Ave|Vancouver|WA|98682|45.641519|-122.530843|exact

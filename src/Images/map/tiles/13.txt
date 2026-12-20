@@ -1,0 +1,1157 @@
+M||-281,-340 -283,-338 -284,-331 -286,-326
+M||-322,32 -321,29 -324,8 -324,-7 -323,-35 -320,-70
+M||-318,-156 -298,-148 -290,-148 -281,-150 -274,-156 -270,-164 -269,-176 -272,-183 -285,-203
+M||-329,-169 -341,-169
+P|Morrison Bridge|-348,-170 -335,-160
+M||-302,-239 -299,-202 -300,-192 -301,-188 -305,-181 -312,-175 -320,-171 -329,-169
+M||-277,-442 -282,-408 -283,-363
+M||-255,-161 -266,-164 -273,-168 -279,-174 -282,-180 -289,-198 -293,-215 -293,-226 -291,-238
+M||-285,-203 -286,-216 -275,-255 -270,-277
+M||-320,-70 -318,-72
+R||256,270 389,271
+R||-65,260 -22,260
+R||473,271 656,272 661,274 692,274
+R||399,271 422,271
+R||208,25 208,28 154,93
+R||-284,-4 -342,-5
+P|Hawthorne Bridge|-153,-2 -157,-2
+R||-71,-371 -71,-423
+R||80,24 80,28 133,93
+R||659,228 710,229
+R||105,260 109,262 178,262 182,261
+R||192,-264 349,-263
+R||-252,-266 -231,-266
+R||65,119 91,98
+R||254,635 271,636
+R||-248,75 -231,75
+R||255,71 378,71
+R||378,87 524,88
+R||188,160 199,172
+S|Morrison Bridge|-151,-161 -163,-161
+R||410,-158 418,-158
+R||-179,-167 -151,-167
+M|Morrison Bridge|-170,-161 -255,-161
+R||-45,-344 -45,-296 -43,-291
+M|Marquam Bridge|-317,134 -315,131
+R||74,406 66,416 58,443
+R||-22,375 -19,370 3,351 7,349 11,350
+R||-146,347 -127,347
+P|Northeast Martin Luther King Junior Boulevard|-177,-423 -178,-397
+M|Southeast Martin Luther King Junior Boulevard|-180,124 -180,131
+S|Southeast Sandy Boulevard|-91,-217 -75,-239
+R||255,116 376,117 381,114 403,114
+R||-205,128 -185,128
+R||378,61 524,62
+R||89,172 99,160
+R||-98,-318 -98,-265
+R||381,28 381,-1
+R||377,297 377,350
+S|Southeast 25th Avenue|384,-136 384,-151
+R||685,298 685,481
+R||683,30 683,150
+R||144,214 133,226
+R||-152,-29 32,-28
+R||410,-27 578,-26
+S|Southeast Water Avenue|-278,-231 -283,-214 -283,-209 -284,-56
+R||398,666 603,667
+R||32,83 36,83 89,147
+R||499,163 499,225
+R||502,297 504,599
+R||501,666 502,719
+R||398,620 476,621
+S|Southeast Belmont Street|-171,-131 -155,-132
+R||-125,-292 34,-291
+R||166,-369 166,-291
+R||165,-238 164,25
+R||163,296 162,341
+R||437,-238 436,-55
+R||424,592 424,719
+R||423,297 423,402
+R||428,114 428,163
+R||8,-344 7,-349 7,-370
+R||-215,295 -182,295
+R||7,-370 8,-422
+R||168,244 194,223
+R||112,-183 111,25
+R||110,296 110,398
+R||397,402 711,403
+R||18,396 -22,397
+R||113,-369 113,-411
+R||160,-422 351,-421
+R||31,320 136,321
+R||242,323 397,323
+R||-191,321 -181,321
+M|Marquam Bridge|-317,134 -331,149 -413,219
+R||217,-54 217,25
+R||215,346 215,451 214,477
+R||218,-264 218,-133
+R||209,296 209,309
+R||57,296 57,345
+R||60,-159 59,-56
+R||60,-370 60,-343
+R||-116,446 -102,446
+R||397,481 746,481
+R||18,464 45,464
+R||476,383 555,384
+R||83,372 213,373 217,375 397,376
+R||-231,-56 -188,-56
+R||321,455 319,515 317,520
+R||323,-133 323,-152
+R||331,29 331,162
+R||321,297 321,347
+R||603,667 603,719
+R||608,298 608,344
+R||255,188 473,189
+R||533,170 576,170
+R||-204,-345 -203,-370
+R||-230,-345 -204,-345
+R||-45,-370 -45,-423
+P|Morrison Bridge|-384,-183 -367,-177
+R||659,251 692,251
+R||256,244 422,245
+R||-99,234 -94,234
+R||473,246 523,246 528,243 551,243 591,243 597,245 659,244
+R||473,225 473,271
+R||477,508 477,547
+R||320,505 397,505
+P|Southeast Martin Luther King Junior Boulevard|-178,-371 -178,-344
+S|Southeast Stark Street|-260,-240 -204,-239
+R||154,93 144,81
+R||-179,-187 -231,-187
+R||-98,-371 -98,-423
+R||-127,155 -74,155
+R||607,149 656,149 662,151 710,150
+R||199,172 209,160
+R||157,160 188,160
+R||-172,155 -154,155
+R||99,160 129,160
+R||628,667 628,719
+R||634,298 634,403
+R||636,632 636,667
+R||-306,-82 -284,-82
+R||654,667 654,718
+R||666,589 666,650
+R||555,309 555,342
+R||552,667 552,719
+R||136,425 327,425 336,428 397,429
+R||-132,429 -117,429
+R||106,60 108,58 144,58 178,59 181,60
+R||222,119 224,123 224,160
+R||251,27 247,35 152,149
+S|Southeast Yamhill Street|-284,-109 -257,-109
+S|Southeast Yamhill Street|-257,-109 -179,-108
+R||33,-107 86,-107
+R||244,-106 524,-106
+R||-152,-108 -20,-107
+R||65,119 64,122 63,159 63,197 65,200
+R||-71,-371 -72,-315
+R||-75,-239 -72,-232 -72,-213
+R||-203,-370 -203,-423
+R||409,-132 410,-129 410,29
+R||403,114 403,160 401,162
+R||169,76 222,119
+S|Southeast 20th Avenue|245,-369 245,-355
+R||242,297 241,488
+R||528,650 528,663 527,666
+R||-117,429 -117,464
+R||234,583 297,583
+R||461,552 503,541
+R||671,508 671,512 624,531
+R||608,542 685,511 685,508
+R||503,541 507,543 553,543 556,541
+R||345,455 345,526 343,531
+R||355,29 356,297
+R||189,296 188,474
+R||192,-369 192,-290
+R||193,-133 193,-111
+R||268,297 268,306
+R||271,636 271,669
+R||280,29 280,71
+R||270,-280 269,-264
+R||270,-106 270,-54
+R||450,297 449,344
+R||464,-238 463,0
+R||452,114 451,163
+S|Southeast 4th Avenue|-183,257 -182,281
+R||192,-369 193,-453
+R||46,443 45,490
+R||65,200 92,222
+S|Northeast 12th Avenue|34,-370 34,-386
+S|Southeast Division Street|-203,155 -199,162 -193,167 -136,212
+R||162,451 319,451 320,452 321,455
+R||397,455 707,455
+R||255,83 251,83 198,147
+R||144,105 143,145
+R||143,174 144,214
+R||133,226 143,239 154,227
+R||140,-369 139,-343
+R||137,296 136,425
+R||144,25 144,81
+R||32,25 36,28 45,40
+R||157,176 155,167
+R||140,-369 139,-425
+R||-144,-449 -18,-449
+R||-20,-160 -22,260
+R||-19,-370 -19,-318
+R||-22,375 -22,397
+R||255,215 473,215
+R||473,225 499,225
+R||525,207 607,207
+R||-127,208 31,208
+R||-19,-370 -18,-423
+S|Southeast Powell Boulevard Frontage Road|83,455 88,460 93,462 124,472
+R||154,227 144,214
+R||87,-368 87,-343
+R||84,296 84,345
+P|Northeast 14th Avenue|87,-375 87,-391
+R||298,-368 297,-238
+R||294,451 293,505 291,509
+R||306,29 306,35
+R||295,270 295,297
+R||297,-106 296,-53
+R||296,-1 296,23
+R||-124,-371 -124,-397
+R||575,143 577,147 578,169
+R||585,589 584,594 584,667
+R||139,-212 244,-211
+R||-230,-213 -231,75
+M|Northeast Grand Avenue|-151,-371 -151,-410
+M||-265,-363 -264,-391 -261,-407 -255,-422 -248,-432 -238,-441 -223,-448 -169,-459
+R||-151,-318 34,-317
+M||-302,-239 -297,-214
+S|Southeast Belmont Street|-151,-135 -117,-135
+R||410,-151 384,-151
+R||-179,-160 -283,-160
+S|Southeast Hawthorne Boulevard|-153,23 -126,23
+R||-180,-4 -259,-4
+S|Southeast Madison Street|-13,-2 -99,-2
+M|Marquam Bridge|-333,-75 -340,-28 -341,-16 -339,5
+M||-328,-74 -321,-118
+S|Southeast Stark Street|7,-239 113,-238
+M|Southeast Grand Avenue|-154,155 -153,129
+G||-476,-38 -464,-84 -462,-84 -461,-88 -462,-89 -440,-154 -387,-288 -380,-313 -375,-342 -373,-345 -374,-353 -372,-372 -371,-381 -372,-387 -381,-446 -388,-481 -391,-490 -402,-516 -415,-507 -418,-510 -428,-510 -413,-493 -407,-491 -394,-465 -390,-452 -389,-444 -390,-432 -394,-403 -394,-345 -395,-345 -397,-323 -396,-322 -409,-287 -410,-287 -485,-90 -500,-47 -476,-38
+R||323,-133 322,28
+M||-298,-275 -303,-252 -302,-239
+M||-320,-72 -316,-114 -311,-141 -293,-198 -268,-300 -266,-322 -265,-363
+M||-311,-101 -307,-106 -300,-110 -295,-111 -284,-109
+R||-183,257 -155,258 -149,259
+M|Southeast McLoughlin Boulevard|-137,471 -145,437 -149,411
+M||-276,-363 -278,-331 -281,-314
+M||-272,-363 -266,-590
+S|Southeast Morrison Street|-20,-160 -98,-161
+S|Southeast 26th Avenue|398,297 397,300 397,342
+R||32,-2 57,-2
+R||3,429 3,486
+S|Southeast 11th Avenue|8,-344 8,-332 7,-327
+P|East Burnside Street|-199,-371 -191,-370
+R||-127,129 32,129
+R||397,348 410,344
+S|Southeast Powell Boulevard Frontage Road|146,467 140,462 133,459 110,457 87,453
+P|Hawthorne Bridge|-339,16 -318,21
+G||395,585 374,585 300,555 300,516 395,556 395,585
+S|Southeast 26th Avenue|397,388 398,535
+R||139,146 130,143
+R||130,143 131,152
+R||147,173 157,176
+R||256,297 247,286
+P|Hawthorne Bridge|-278,-3 -294,-1 -324,12
+S|Southeast Hawthorne Boulevard|6,23 10,23
+M|Southeast Martin Luther King Junior Boulevard|-152,410 -152,418
+P|East Burnside Street|-151,-371 7,-370
+R||115,-186 244,-185
+G||241,-130 241,-102 239,-102 239,-111 227,-111 226,-93 224,-93 224,-83 167,-83 168,-115 179,-115 179,-111 193,-111 193,-110 204,-110 204,-130 241,-130
+G||447,330 426,330 426,320 438,321 438,315 447,315 447,330
+G||201,-392 196,-392 196,-384 201,-384 201,-392
+R||34,-265 111,-264
+S|Northeast Sandy Boulevard|139,-425 193,-453
+S|Southeast Clay Street|-264,49 -205,49
+S|Southeast Milwaukie Avenue|17,370 18,386
+R||-101,417 -102,572
+R||32,51 52,51
+R||-203,-423 -177,-423
+R||384,-131 384,-53
+S|Southeast Belmont Street|409,-132 463,-131
+S|Southeast Morrison Street|384,-151 286,-152
+R||-152,-187 33,-186
+S|Southeast Stark Street|-178,-240 -165,-239
+R||-221,257 -183,257
+M||-286,-246 -283,-262
+M||-291,-238 -286,-256 -283,-262
+R||378,29 378,162
+S|Southeast 7th Avenue|-98,-177 -98,-161
+S|Southeast Belmont Street|-98,-134 -7,-134
+R||96,-399 100,-396 140,-396
+S|Northeast Sandy Boulevard|109,-408 104,-407 86,-397
+S|Southeast Water Avenue|-284,74 -286,76 -286,129
+S|Northeast Sandy Boulevard|109,-408 139,-425
+S|Northeast Sandy Boulevard|87,-391 88,-394
+S|Southeast 12th Avenue|33,-238 34,-344
+R||88,-398 87,-400 87,-422
+S|East Burnside Street|256,-369 351,-368
+P|Northeast Couch Street|87,-391 84,-394 81,-396
+S|East Burnside Street|92,-370 113,-369
+S|Northeast 14th Avenue|92,-370 89,-372 87,-375
+P|Northeast 14th Avenue|82,-369 87,-375
+S|East Burnside Street|82,-369 87,-368
+R||87,-289 85,-83
+R||139,-425 138,-439 139,-506
+S|Southeast 12th Avenue|33,-10 33,-55
+S|Southeast 12th Avenue|32,25 32,18
+S|Southeast Division Street|398,297 450,297
+S|Northeast 12th Avenue|34,-422 35,-529
+M|Southeast Grand Avenue|-152,-108 -151,-115
+R||-204,-345 -205,-213
+S|Southeast Mill Street|-180,102 -153,102
+S|Southeast 3rd Avenue|-205,102 -205,128
+R||89,147 78,159
+R||209,160 224,160
+R||144,81 133,93
+R||198,147 188,160
+P|Hawthorne Bridge|-170,-2 -192,-3
+P|East Burnside Street|60,-370 82,-369
+P|Northeast Couch Street|34,-396 -98,-397
+R||-94,234 -74,234
+R||-75,295 -65,295 -58,297
+R||-151,201 -151,155
+S|Southeast Water Avenue|-216,177 -210,183 -199,199 -191,212 -188,219
+R||-97,-55 -92,-55
+M|Marquam Bridge|-315,131 -310,121 -306,109 -305,101 -305,85 -309,66 -322,32
+M|Marquam Bridge|-328,43 -310,73 -306,92 -306,101 -308,113 -310,120 -317,134
+M||-283,-363 -286,-326
+M|Marquam Bridge|-333,-5 -333,-36 -328,-74
+R||-148,295 -149,259
+R||-124,260 -109,260
+S|Southeast Milwaukie Avenue|18,449 18,464
+M|Southeast Powell Boulevard|-142,417 -118,416
+S|Southeast Milwaukie Avenue|18,420 18,429
+R||-49,419 -49,513 -52,553 -52,624 -38,695 -27,728
+R||-75,419 -76,623 -69,659
+G||134,168 139,171 143,172 149,170 152,168 155,161 155,155 153,151 148,148 144,147 138,149 134,151 131,158 132,164 134,168
+R||199,172 250,235 256,236
+R||144,105 154,93
+R||154,227 182,261
+R||133,93 144,105
+R||99,160 89,147
+R||143,239 143,296
+R||133,226 80,290 78,292 78,296
+R||89,172 65,200
+R||556,541 553,539 506,539 503,541
+M||-335,-160 -318,-156
+S|Southeast 7th Avenue|-99,-2 -99,6
+R||268,349 267,496
+S|Southeast Division Street|268,297 295,297
+S|Southeast Division Street|256,297 268,297
+S|Southeast 26th Avenue|397,348 397,356
+R||280,71 281,162
+R||-151,181 32,182
+R||-43,416 -49,410
+R||-49,410 -54,416
+R||-148,321 -127,321
+P|Northeast Couch Street|81,-396 47,-396
+R||-259,22 -190,23
+S|Southeast Water Avenue|-286,129 -284,139 -280,148 -273,155 -263,160
+R||-216,177 -220,183 -221,193
+S|Southeast Water Avenue|-284,129 -284,74
+S|Southeast 20th Avenue|245,-337 246,-341 245,-348
+R||246,-343 432,-342
+P|Northeast Couch Street|-178,-397 -186,-397 -190,-394
+R||30,345 161,346
+P|Northeast Couch Street|-199,-373 -204,-371
+R||-124,-344 -124,-371
+R||-124,-397 -124,-423
+R||-124,-344 -3,-344
+R||550,30 551,243
+R||607,30 606,245
+S|Southeast 20th Avenue|255,150 255,29
+S|Southeast Hawthorne Boulevard|240,25 144,25
+R||139,-238 138,-56
+S|Southeast Hawthorne Boulevard|144,25 138,25
+R||141,-317 389,-316 397,-317 456,-317 460,-315 503,-315
+S|Southeast Hawthorne Boulevard|138,25 44,24
+R||147,173 152,170 155,167
+S|Southeast 20th Avenue|255,168 256,164
+R||578,172 579,294 581,300 581,344
+R||579,170 609,176 707,177
+S|Southeast 20th Avenue|255,150 254,159
+R||256,162 261,162 401,162
+R||209,160 198,147
+S|Southeast 20th Avenue|255,168 256,297
+R||78,159 89,172
+S|Southeast 26th Avenue|397,342 397,348
+R||555,346 556,582 555,587
+S|Southeast 26th Avenue|397,356 397,376
+R||410,344 449,344
+R||390,350 397,348
+R||410,344 397,342
+R||321,351 321,401
+R||390,350 397,356
+S|Southeast 7th Avenue|-98,-48 -98,-17
+R||-98,-81 33,-81
+S|Southeast Taylor Street|-284,-82 -179,-82
+R||139,-54 435,-53
+S|Southeast 8th Avenue|-75,295 -75,397
+M|Southeast 8th Avenue|-75,397 -75,409
+R||-22,397 -23,418
+M|Southeast Woodward Street|-75,397 -128,397
+S|Southeast Division Place|-182,295 -148,295
+S|Southeast Division Place|-148,295 -99,295
+R||-22,397 -49,397
+R||-237,257 -221,257
+P|Burnside Bridge|-259,-373 -217,-372
+P|Morrison Bridge|-341,-169 -348,-170
+M|Southeast Grand Avenue|-149,411 -151,392
+S|Southeast Sandy Boulevard|-43,-291 -35,-302 -19,-318
+R||-72,-213 -73,-160
+S|Southeast Stark Street|-46,-239 7,-239
+S|Southeast 20th Avenue|245,-337 244,-27
+S|Southeast 20th Avenue|245,-348 244,-345 245,-337
+S|Northeast 20th Avenue|246,-473 245,-369
+R||59,56 91,96
+R||59,56 45,40
+R||45,40 52,51 59,56
+R||21,363 112,436 114,434
+P|Southeast Powell Boulevard|18,433 51,445
+M|Southeast Grand Avenue|-153,102 -153,76
+M|Southeast Grand Avenue|-153,50 -153,23
+R||-153,76 32,77
+R||-153,102 32,103
+P|East Burnside Street|40,-370 45,-370
+S|Southeast Clay Street|-47,50 32,51
+S|Southeast Division Street|55,296 84,296
+P|Southeast Powell Boulevard|145,472 117,464 87,453
+S|Southeast Milwaukie Avenue|18,464 18,515
+R||-178,-344 -151,-344
+S|Southeast Belmont Street|393,-132 387,-133 384,-136
+R||348,-27 348,29
+S|Southeast 12th Avenue|17,370 21,363
+S|Southeast 11th Avenue|12,355 17,370
+R||450,558 451,582 449,608 450,719
+R||-49,397 -49,410
+R||436,29 436,62
+R||659,30 659,298
+S|Southeast Hawthorne Boulevard|436,29 389,29
+S|Southeast Hawthorne Boulevard|489,30 463,29
+R||-205,23 -205,49
+S|Southeast Hawthorne Boulevard|32,25 44,24
+S|Southeast Hawthorne Boulevard|44,24 35,22 32,18
+S|Southeast Hawthorne Boulevard|22,23 30,22 32,18
+S|Southeast 4th Place|-164,295 -164,321
+R||659,344 659,402
+R||659,344 659,298
+S|Southeast Belmont Street|244,-133 352,-132
+S|Southeast Belmont Street|138,-133 244,-133
+S|Southeast Belmont Street|366,-132 384,-131
+R||463,0 463,29
+R||436,0 463,0
+R||463,0 524,0
+R||403,114 436,114
+R||436,114 524,114
+S|Southeast 11th Avenue|6,-160 6,23
+R||-68,-251 -72,-254 -72,-265
+R||-98,-233 -98,-222 -94,-213
+R||-47,-81 -48,234
+R||-178,-266 -186,-266
+R||-178,-266 7,-265
+S|Southeast 11th Avenue|7,-327 6,-160
+S|Southeast 7th Avenue|-98,-118 -98,-63
+S|Southeast Morrison Street|-98,-161 -125,-161
+R||-73,-134 -74,155
+R||-204,-345 -178,-344
+S|Southeast Water Avenue|-284,29 -284,50
+R||110,-343 39,-344
+S|Southeast Stark Street|204,-238 349,-238
+R||-74,234 -75,256 -77,259
+R||92,222 118,244
+R||134,170 40,285 35,288 31,288
+R||-22,234 31,235
+R||65,200 31,241
+R||-177,-423 -151,-423
+R||608,344 609,591
+S|Southeast Milwaukie Avenue|18,429 18,433
+P|Southeast Powell Boulevard|18,429 -1,424
+S|Southeast Clay Street|-153,50 -47,50
+P|Southeast Martin Luther King Junior Boulevard|-178,-300 -179,-187
+M|Southeast Martin Luther King Junior Boulevard|-180,34 -180,49
+M|Southeast Martin Luther King Junior Boulevard|-179,-56 -179,-42
+M|Southeast Martin Luther King Junior Boulevard|-180,102 -180,124
+R||-152,-82 -98,-81
+M||-281,-274 -276,-298 -275,-312 -275,-320
+M||-285,-203 -289,-211 -290,-220 -286,-246
+S|Southeast 12th Avenue|34,-347 34,-363
+S|Southeast Division Street|95,296 143,296
+M|Ross Island Bridge|-381,443 -185,422
+R||299,509 298,514 297,583
+P|Southeast Powell Boulevard|-23,422 18,433
+R||-180,124 -175,129 -153,129
+S|Southeast Water Avenue|-263,160 -244,160 -242,159
+R||478,565 477,572
+S|Southeast Morrison Street|33,-160 20,-160
+M||-280,-363 -281,-340
+S|Southeast Belmont Street|33,-134 138,-133
+S|Southeast 8th Avenue|-75,295 -72,290 -71,286 -64,278
+M|Marquam Bridge|-334,31 -328,43
+M|Marquam Bridge|-322,32 -327,20 -333,-5
+M||-281,-314 -291,-265 -310,-199 -317,-169 -333,-75
+M||-321,-118 -310,-184 -294,-239 -278,-303 -273,-341 -272,-363
+M|Marquam Bridge|-367,180 -331,149 -317,134
+P|Hawthorne Bridge|-343,14 -339,16
+P|Northeast Couch Street|-124,-397 -151,-397
+S|Southeast Belmont Street|352,-132 366,-132
+P|Hawthorne Bridge|-242,22 -209,22
+S|Southeast Division Street|-112,231 -102,239
+M|Southeast Grand Avenue|-151,392 -152,375
+M|Southeast Martin Luther King Junior Boulevard|-155,389 -152,410
+M|Southeast Martin Luther King Junior Boulevard|-180,131 -180,141 -177,154
+S|Southeast Mill Street|-205,102 -180,102
+R||-181,321 -164,321
+S|Southeast Hawthorne Boulevard|255,29 251,27
+S|Southeast Hawthorne Boulevard|251,27 243,25
+P|Southeast Powell Boulevard|54,446 57,447
+P|Southeast Powell Boulevard|31,433 18,429
+R||-151,155 -152,137 -153,129
+S|Southeast 11th Avenue|6,23 4,328 11,350
+S|Southeast 12th Avenue|31,261 32,51
+S|Southeast 26th Avenue|398,566 398,702
+R||32,159 78,159
+S|Southeast Division Street|-102,239 -77,259
+R||-124,-423 -124,-449
+R||-45,-423 -44,-505
+R||34,-422 117,-422 122,-420 124,-416
+R||-124,-423 34,-422
+R||140,-396 407,-394
+R||60,-343 60,-238
+R||351,-342 349,-238
+G||83,-213 83,-183 56,-183 56,-173 50,-173 36,-173 36,-236 83,-236 83,-213
+G||111,-506 111,-471 127,-471 126,-435 84,-436 64,-436 64,-490 62,-492 63,-507 111,-506
+S|Southeast 12th Avenue|32,18 32,16
+R||59,0 59,24
+R||85,-26 85,24
+R||85,-78 85,-30
+R||138,-2 243,-1
+R||87,-28 238,-27
+R||244,-80 659,-79
+R||84,-82 84,-79 87,-79 87,-82 84,-82
+R||57,-2 59,0 61,-2 59,-4 57,-2
+R||83,-28 85,-26 87,-28 85,-30 83,-28
+R||191,-54 191,25
+R||436,62 436,114
+S|Southeast 7th Avenue|-99,223 -99,235 -102,239
+S|Southeast Division Street|143,296 163,296
+S|Southeast Division Street|163,296 209,296
+R||-74,155 32,155
+R||384,-53 384,-43
+R||-74,155 -74,234
+R||267,583 266,636
+R||297,583 296,661 313,714
+R||610,667 700,667
+R||603,667 610,667
+R||397,507 715,508
+R||529,344 528,384
+S|Southeast Milwaukie Avenue|18,415 18,420
+R||-49,397 -75,397
+R||137,-317 139,-315 141,-316 140,-319 137,-317
+R||578,169 576,170 577,172 579,171 578,169
+R||323,349 377,350
+R||557,344 575,344
+R||554,342 553,345 556,346 557,343 554,342
+R||-23,422 -23,570 -25,589 -25,625 -11,695
+M||-274,-433 -276,-363
+M||-286,-326 -298,-275
+R||-205,75 -153,76
+R||268,349 319,349
+M||-297,-214 -296,-195 -299,-154 -297,-146 -295,-141 -289,-133 -278,-128 -266,-127 -247,-131
+S|Southeast 20th Avenue|254,159 254,161
+S|Southeast 20th Avenue|256,162 256,159
+S|Southeast 20th Avenue|254,161 254,163
+S|Southeast 20th Avenue|256,164 256,162
+S|Southeast 20th Avenue|254,163 255,168
+S|Southeast 20th Avenue|256,159 255,150
+R||194,221 157,176
+R||93,99 130,143
+R||196,221 221,200
+R||93,96 119,76
+R||-101,417 -101,411
+M|Ross Island Bridge|-185,422 -142,417
+P|Hawthorne Bridge|-168,23 -156,23
+M|Southeast Powell Boulevard|-94,417 -101,417
+P|Southeast Powell Boulevard|-94,417 -89,419 -49,419
+M|Southeast Powell Boulevard|-101,417 -110,417
+R||12,418 7,416 -14,416 -23,418
+M|Southeast Martin Luther King Junior Boulevard|-157,350 -156,377
+P|Southeast Powell Boulevard|87,453 58,443
+P|Southeast Powell Boulevard|83,455 109,464 144,475
+S|Southeast 12th Avenue|21,363 22,360
+S|Southeast 3rd Avenue|-205,128 -205,146 -203,155
+R||607,203 710,203
+S|Southeast Hawthorne Boulevard|29,25 32,25
+S|Southeast Morrison Street|286,-152 259,-152 237,-159 33,-160
+M|Southeast Martin Luther King Junior Boulevard|-180,-4 -180,9
+P|East Burnside Street|-191,-370 -178,-371
+P|Hawthorne Bridge|-209,22 -168,23
+S|Southeast Madison Street|-134,-3 -153,-2
+S|Southeast Hawthorne Boulevard|-99,23 -21,24
+R||295,297 294,349
+S|Southeast Division Street|321,297 398,297
+S|Northeast Sandy Boulevard|86,-397 81,-396
+S|Northeast Sandy Boulevard|88,-394 106,-405 109,-408
+M|Southeast Grand Avenue|-153,129 -153,102
+S|Southeast Water Avenue|-242,159 -236,160 -230,163 -216,177
+S|Southeast Water Avenue|-242,159 -244,158 -263,158
+M|Southeast McLoughlin Boulevard|-152,418 -143,467
+M|Southeast Martin Luther King Junior Boulevard|-157,301 -157,347
+S|Southeast 7th Avenue|-99,62 -99,208
+P|Hawthorne Bridge|-192,-3 -278,-3
+M|Southeast Grand Avenue|-153,23 -153,-2
+M|Southeast Martin Luther King Junior Boulevard|-180,19 -180,34
+P|Morrison Bridge|-335,-160 -309,-144 -300,-140 -290,-137 -274,-135 -229,-135
+S|East Burnside Street|140,-369 192,-369
+M|Marquam Bridge|-339,5 -336,22 -334,31
+R||-125,-292 -124,-344
+S|Southeast Stark Street|-93,-239 -75,-239
+P|Hawthorne Bridge|-339,13 -343,14
+P|Hawthorne Bridge|-339,13 -348,10
+P|Hawthorne Bridge|-434,-20 -457,-28
+S|Southeast 8th Avenue|-63,269 -74,285 -75,289 -75,295
+R||-48,311 -49,397
+S|Southeast Division Street|-43,285 -32,294 -22,295
+S|Southeast Division Street|-51,279 -53,276 -60,272
+S|Southeast Division Street|-60,272 -59,274 -54,278
+S|Southeast 12th Avenue|22,360 29,352 30,347
+R||131,152 129,160 131,167 134,170 139,173 147,173
+R||155,167 157,158 154,150 151,148 146,146 139,146
+R||139,146 134,149 131,152
+S|Southeast Stark Street|349,-238 406,-238
+R||33,-55 57,-55
+S|Southeast 12th Avenue|33,-55 33,-238
+S|Southeast Division Street|-22,295 4,295
+M|Southeast Grand Avenue|-154,157 -154,155
+M|Southeast Grand Avenue|-154,188 -154,157
+M|Southeast Grand Avenue|-152,361 -153,301
+M|Southeast Grand Avenue|-153,301 -154,188
+M|Southeast Martin Luther King Junior Boulevard|-158,219 -157,301
+M||-215,-459 -230,-457 -245,-451 -256,-443 -267,-431 -273,-421 -278,-404 -280,-363
+M|Southeast Grand Avenue|-151,-292 -151,-310
+M|Southeast Martin Luther King Junior Boulevard|-179,-89 -179,-88
+M|Southeast Grand Avenue|-151,-152 -151,-161
+M|Morrison Bridge|-163,-161 -170,-161
+S|Southeast Division Place|-99,295 -75,295
+P|Southeast Powell Boulevard|-23,418 -43,416
+M||-281,-340 -282,-319 -281,-314
+S|Southeast Division Street|-73,262 -63,269
+R||194,221 194,223 196,223
+R||91,96 91,98 93,99
+R||247,286 196,223
+R||268,306 268,349
+R||93,99 93,96 91,96
+R||196,223 196,221 194,221
+R||-182,295 -181,325
+M||-320,-70 -320,-72
+R||192,-159 192,-147
+R||269,-264 269,-238
+R||-127,218 -127,205
+R||-204,-187 -204,-174
+R||-205,-213 -204,-187
+R||-205,-29 -205,-4
+R||-205,-4 -205,23
+R||-204,-174 -204,-135
+R||-205,-82 -205,-29
+R||-204,-135 -205,-82
+R||-231,75 -205,75
+R||-45,-286 -46,-265
+R||-231,-266 -231,-240
+R||-231,-240 -230,-213
+R||-230,-375 -230,-305
+R||397,429 746,429
+R||321,455 397,455
+R||110,398 397,402
+R||476,367 476,377
+R||476,359 476,367
+R||476,344 476,359
+R||476,377 476,383
+R||624,531 608,537
+R||685,481 685,495
+R||685,495 685,508
+R||636,591 636,627
+R||636,627 636,632
+R||666,650 667,667
+R||-292,-56 -284,-56
+R||-327,-56 -292,-56
+R||-230,-305 -231,-266
+R||-229,-441 -230,-375
+R||-186,-266 -231,-266
+S|East Burnside Street|87,-368 92,-370
+P|East Burnside Street|7,-370 34,-370
+P|Southeast Powell Boulevard|267,500 280,505
+P|East Burnside Street|-204,-371 -199,-371
+P|Northeast Couch Street|47,-396 34,-396
+M|Northeast Grand Avenue|-151,-429 -150,-450
+M|Southeast Martin Luther King Junior Boulevard|-159,199 -158,219
+M|Southeast Martin Luther King Junior Boulevard|-161,186 -159,199
+S|East Burnside Street|192,-369 234,-369
+S|East Burnside Street|234,-369 245,-369
+S|East Burnside Street|113,-369 140,-369
+S|East Burnside Street|245,-369 256,-369
+S|Southeast 20th Avenue|245,-355 245,-348
+S|Southeast Milwaukie Avenue|18,396 18,415
+S|Southeast Milwaukie Avenue|18,433 18,449
+S|Southeast Milwaukie Avenue|18,386 18,396
+S|Southeast Belmont Street|-7,-134 6,-134
+S|Southeast Belmont Street|-117,-135 -98,-134
+S|Southeast Belmont Street|21,-134 33,-134
+S|Southeast Belmont Street|6,-134 21,-134
+S|Southeast Morrison Street|20,-160 6,-160
+S|Southeast Morrison Street|-138,-161 -151,-161
+M||-318,-72 -311,-101
+S|Southeast 12th Avenue|32,16 32,-2
+M|Southeast Grand Avenue|-151,-135 -151,-152
+S|Southeast Hawthorne Boulevard|10,23 14,23
+S|Southeast 12th Avenue|34,-344 34,-347
+R||271,636 297,636
+R||527,666 527,718
+S|Southeast Water Avenue|-185,233 -183,257
+S|Southeast 20th Avenue|243,-1 243,25
+R||243,-1 436,0
+S|Southeast Division Street|659,298 708,298
+R||-284,-135 -204,-135 -183,-134 -179,-133
+P|Burnside Bridge|-217,-372 -204,-371
+S|Southeast 4th Avenue|-182,281 -182,295
+S|Southeast Water Avenue|-284,50 -284,64
+S|Southeast Sandy Boulevard|-43,-291 -46,-289 -54,-275 -55,-272
+S|Southeast Sandy Boulevard|-55,-272 -52,-274 -43,-289 -43,-291
+S|Southeast Sandy Boulevard|-68,-251 -55,-272
+R||115,-264 139,-264
+R||113,-369 113,-347
+R||113,-262 115,-264 113,-267 111,-264 113,-262
+R||192,-290 520,-289
+R||87,-289 89,-291 87,-293 84,-291 87,-289
+R||87,-317 87,-293
+R||40,-317 36,-318 34,-317
+R||60,-317 137,-317
+R||34,-317 39,-316 40,-317
+R||-58,297 -53,301 -50,306
+M|Southeast Powell Boulevard|-110,417 -118,416
+P|Southeast Powell Boulevard|-54,416 -68,416
+M|Southeast Powell Boulevard|-80,416 -90,416
+P|Southeast Powell Boulevard|-1,424 -19,419
+S|Southeast Sandy Boulevard|34,-363 45,-370
+S|Southeast Sandy Boulevard|34,-363 22,-354
+S|Southeast Stark Street|-151,-239 -125,-239
+R||-125,-239 -125,-266
+S|Southeast Sandy Boulevard|-75,-239 -68,-251
+S|Southeast Stark Street|-75,-239 -46,-239
+S|Southeast Stark Street|-125,-239 -103,-239
+R||-125,-213 -125,-231
+R||34,-344 8,-344
+S|Southeast Sandy Boulevard|0,-337 8,-344
+R||475,297 476,300 476,344
+S|Southeast Division Street|504,297 527,297
+R||449,344 450,555
+R||476,344 553,344
+P|Morrison Bridge|-255,-161 -281,-161
+S|Southeast Morrison Street|-125,-161 -138,-161
+S|Southeast Morrison Street|6,-160 -20,-160
+S|Southeast Belmont Street|393,-132 409,-132
+S|Southeast Belmont Street|384,-131 393,-132
+S|Southeast Morrison Bridge|-171,-135 -155,-135
+S|Morrison Bridge|-199,-135 -171,-135
+S|Southeast 12th Avenue|30,345 31,303
+S|Southeast Division Street|4,295 24,295
+P|Hawthorne Bridge|-343,14 -348,12
+S|Southeast Division Street|475,297 504,297
+R||473,163 473,225
+R||499,225 525,225
+S|Southeast Hawthorne Boulevard|463,29 436,29
+P|Southeast Powell Boulevard|-43,416 -54,416
+S|Southeast Sandy Boulevard|22,-354 17,-351
+S|Northeast 12th Avenue|34,-386 34,-396
+S|Southeast Sandy Boulevard|8,-344 17,-351
+S|Southeast Sandy Boulevard|-19,-318 0,-337
+S|Southeast 12th Avenue|34,-363 34,-370
+P|East Burnside Street|34,-370 40,-370
+M|Marquam Bridge|-413,219 -367,180
+R||-205,-213 -125,-213
+R||-72,-213 33,-212
+R||-125,-161 -125,-213
+R||-127,205 -126,23
+P|Southeast Martin Luther King Junior Boulevard|-179,-187 -179,-160
+P|Southeast Martin Luther King Junior Boulevard|-179,-133 -179,-130
+P|Southeast Martin Luther King Junior Boulevard|-178,-332 -178,-300
+P|Southeast Martin Luther King Junior Boulevard|-178,-344 -178,-332
+R||-125,-266 -125,-292
+R||-204,-293 -125,-292
+S|Southeast Taylor Street|-179,-82 -172,-82
+S|Southeast 12th Avenue|30,347 30,345
+S|Northeast 12th Avenue|34,-396 34,-422
+S|Southeast 12th Avenue|32,39 32,25
+S|Southeast 12th Avenue|31,295 31,288
+S|Southeast 12th Avenue|31,303 31,295
+M|Southeast Powell Boulevard|-90,416 -94,417
+S|Southeast Division Street|-77,259 -73,262
+S|Southeast Division Street|-63,269 -60,272
+S|Southeast 8th Avenue|-64,278 -62,274
+S|Southeast Division Street|-51,279 -43,285
+S|Southeast Division Street|31,295 43,295
+S|Southeast Division Street|231,296 239,297
+S|Southeast Division Street|209,296 219,296
+S|Southeast Division Street|219,296 231,296
+S|Southeast Division Street|239,297 256,297
+P|Hawthorne Bridge|-318,21 -297,22
+P|Hawthorne Bridge|-255,23 -242,22
+S|Southeast Madison Street|-99,-2 -110,-2
+S|Southeast 7th Avenue|-99,15 -99,23
+S|Southeast 7th Avenue|-99,41 -99,50
+S|Southeast 7th Avenue|-99,50 -99,58
+S|Southeast 7th Avenue|-99,23 -99,41
+S|Southeast 7th Avenue|-99,208 -99,215
+S|Southeast 7th Avenue|-99,215 -99,223
+S|Southeast Division Street|-136,212 -127,218
+S|Southeast Division Street|-119,225 -112,231
+S|Southeast Division Street|-127,218 -119,225
+R||34,-291 60,-291
+R||32,-28 83,-28
+R||33,-81 83,-81
+G||-325,72 -321,94 -314,121 -308,134 -306,141 -308,141 -305,153 -307,153 -305,160 -303,160 -301,167 -295,165 -294,166 -292,166 -292,169 -293,169 -294,171 -296,172 -289,187 -286,188 -286,194 -285,196 -281,199 -279,202 -275,204 -267,211 -262,218 -257,234 -251,239 -248,254 -240,254 -241,257 -239,262 -250,261 -255,263 -256,255 -260,247 -266,230 -270,225 -277,213 -281,209 -287,206 -297,190 -305,173 -308,169 -310,164 -310,155 -311,151 -312,151 -313,148 -312,148 -315,136 -321,121 -323,111 -326,101 -326,97 -334,73 -325,72
+R||581,344 581,403
+R||587,344 663,344 688,350 717,350
+R||525,163 525,207
+R||525,207 526,294 527,297
+R||-101,404 -101,396
+R||-101,411 -101,404
+R||113,-267 113,-340
+R||117,-343 139,-343
+R||-221,193 -222,202
+R||162,351 162,451
+R||163,346 215,346 233,349 268,349
+R||182,261 208,293 209,296
+R||224,160 224,196 221,200
+R||224,160 254,161
+P|Northeast Couch Street|-194,-375 -199,-373
+P|Morrison Bridge|-400,-189 -384,-183
+P|Morrison Bridge|-367,-177 -348,-170
+P|Morrison Bridge|-431,-201 -420,-197
+P|Hawthorne Bridge|-457,-28 -481,-37
+P|Hawthorne Bridge|-458,-26 -434,-18
+P|Hawthorne Bridge|-349,14 -339,16
+P|Hawthorne Bridge|-416,-13 -434,-20
+P|Hawthorne Bridge|-433,-21 -457,-30
+P|Hawthorne Bridge|-434,-18 -349,14
+P|Hawthorne Bridge|-348,10 -433,-21
+P|Hawthorne Bridge|-348,12 -416,-13
+P|Hawthorne Bridge|-482,-35 -458,-26
+P|Hawthorne Bridge|-457,-30 -481,-39
+P|Morrison Bridge|-420,-197 -400,-189
+P|Burnside Bridge|-285,-374 -259,-373
+P|Southeast Powell Boulevard|609,594 643,595 707,589
+P|Southeast Powell Boulevard|398,548 381,543 290,505
+R||449,344 476,344
+R||401,162 399,165 399,295 398,297
+R||401,162 473,163
+R||139,-343 244,-343
+R||139,-343 139,-319
+S|Southeast Clay Street|-180,49 -166,50
+R||527,297 529,300 529,344
+S|Southeast Division Street|527,297 555,298
+S|Southeast Clay Street|-205,49 -180,49
+S|Southeast 3rd Avenue|-205,49 -205,102
+P|Northeast Couch Street|-190,-394 -191,-391 -192,-379 -194,-375
+M||-269,-281 -264,-307 -264,-316 -266,-322
+S|Southeast Stark Street|-165,-239 -151,-239
+R||-149,259 -124,260
+R||-127,295 -128,397
+R||-191,321 -195,323
+S|Southeast Clay Street|-166,50 -153,50
+M|Southeast Martin Luther King Junior Boulevard|-180,9 -180,19
+P|Hawthorne Bridge|-297,22 -255,23
+S|Southeast Water Avenue|-284,64 -284,74
+S|Southeast Clay Street|-271,49 -264,49
+S|Southeast Clay Street|-284,50 -271,49
+R||575,344 581,344
+R||587,344 581,344
+R||84,345 83,382
+M|Southeast Martin Luther King Junior Boulevard|-177,154 -161,186
+R||166,-369 166,-439
+R||377,350 390,350
+P|Southeast Powell Boulevard|470,559 458,556 434,552
+R||438,-51 438,-54 435,-54 435,-52 438,-51
+R||438,-53 524,-52
+R||436,-51 436,0
+R||138,-53 138,-2
+R||61,-55 136,-54
+R||137,-53 139,-54 138,-56 136,-55 137,-53
+R||59,-53 59,-4
+R||57,-53 60,-53 60,-56 58,-56 57,-53
+S|Southeast Hawthorne Boulevard|296,29 280,29
+R||436,0 436,29
+R||411,-211 437,-211
+R||411,-238 411,-185
+R||348,-27 371,-27
+R||371,-27 381,-27
+R||384,-43 384,-36
+S|Southeast Hawthorne Boulevard|-21,24 -13,24
+R||411,-185 410,-134 409,-132
+R||244,-27 348,-27
+R||88,-80 244,-80
+R||418,-158 463,-158
+S|Southeast Hawthorne Boulevard|306,29 296,29
+R||477,572 477,618 475,626 475,666
+M|Morrison Bridge|-229,-135 -199,-135
+R||-125,-235 -125,-239
+S|Southeast Division Street|457,297 466,297
+S|Southeast Division Street|466,297 475,297
+S|Southeast Division Street|450,297 457,297
+R||-327,-30 -321,-30
+R||377,350 376,455 377,462 376,467 371,473 371,475 371,537 370,542
+M|Southeast Martin Luther King Junior Boulevard|-156,377 -155,389
+P|Northeast Martin Luther King Junior Boulevard|-178,-397 -178,-371
+P|Northeast Martin Luther King Junior Boulevard|-176,-444 -177,-423
+S|Southeast 20th Avenue|244,-27 243,-1
+R||238,-27 244,-27
+P|Hawthorne Bridge|-324,12 -331,13 -339,13
+S|Southeast 12th Avenue|33,45 32,39
+M|Northeast Grand Avenue|-151,-410 -151,-423
+R||-151,-423 -124,-423
+M|Northeast Grand Avenue|-151,-423 -151,-429
+P|Morrison Bridge|-281,-161 -297,-161
+P|Morrison Bridge|-297,-161 -304,-161
+M|Southeast Grand Avenue|-152,375 -152,361
+P|Southeast Martin Luther King Junior Boulevard|-179,-160 -179,-133
+P|Southeast Martin Luther King Junior Boulevard|-179,-108 -179,-89
+R||-125,-231 -125,-235
+M|Southeast Martin Luther King Junior Boulevard|-179,-29 -180,-11
+R||-321,-30 -179,-29
+R||-134,-55 -99,-55
+M|Southeast Martin Luther King Junior Boulevard|-179,-82 -179,-75
+M|Southeast Martin Luther King Junior Boulevard|-180,-11 -180,-4
+R||533,170 525,163
+M||-270,-277 -269,-281
+S|Southeast Hawthorne Boulevard|320,28 307,29
+S|Southeast Hawthorne Boulevard|307,29 316,30
+S|Southeast Hawthorne Boulevard|307,29 306,29
+S|Southeast Hawthorne Boulevard|331,29 329,29
+R||-92,-55 33,-55
+S|Southeast 7th Avenue|-98,-63 -99,-60 -100,-53 -98,-48
+S|Southeast 7th Avenue|-98,-48 -97,-50 -97,-60 -98,-63
+S|Southeast 12th Avenue|31,288 31,261
+S|Southeast Division Street|24,295 31,295
+R||162,351 163,346
+R||162,341 161,346
+R||161,346 162,351
+R||163,346 162,341
+S|Southeast 26th Avenue|397,376 397,388
+S|Southeast Stark Street|-273,-238 -268,-240 -260,-240
+S|Southeast Water Avenue|-273,-238 -278,-231
+S|Southeast Water Avenue|-188,219 -185,233
+S|Southeast 7th Avenue|-94,-213 -97,-206 -98,-191
+S|Southeast Division Street|-54,278 -51,279
+M|Southeast Martin Luther King Junior Boulevard|-180,76 -180,102
+M|Southeast Martin Luther King Junior Boulevard|-180,49 -180,76
+S|Southeast Belmont Street|-179,-133 -176,-131 -171,-131
+M|Southeast Grand Avenue|-151,-161 -152,-178
+R||-179,-187 -152,-187
+M|Southeast Grand Avenue|-151,-344 -151,-371
+R||-151,-344 -124,-344
+R||-230,-319 -151,-318
+M|Southeast Grand Avenue|-151,-318 -151,-344
+R||86,-186 110,-186
+R||113,-262 112,-188
+R||114,-184 114,-187 111,-187 110,-184 114,-184
+R||-179,-29 -152,-29
+M|Southeast Grand Avenue|-153,-2 -152,-21
+M|Southeast Grand Avenue|-152,-29 -152,-47
+R||-179,-56 -169,-55
+M|Southeast Grand Avenue|-152,-73 -152,-82
+S|Southeast Taylor Street|-172,-82 -152,-82
+M|Southeast Grand Avenue|-152,-82 -152,-100
+R||-167,-107 -152,-108
+R||139,-291 192,-290
+R||89,-291 139,-291
+R||192,-290 192,-238
+R||192,-238 192,-159
+R||139,-315 139,-291
+R||139,-291 139,-238
+S|Southeast Stark Street|113,-238 127,-238
+S|Southeast Stark Street|127,-238 139,-238
+S|Southeast Stark Street|139,-238 204,-238
+P|Hawthorne Bridge|-156,23 -153,23
+S|Southeast Division Street|84,296 95,296
+S|Southeast Division Street|43,295 55,296
+P|Southeast Powell Boulevard|58,443 51,441
+P|East Burnside Street|-178,-371 -151,-371
+R||475,666 476,717
+R||-98,-449 -97,-475
+R||-50,306 -48,311
+S|Southeast 8th Avenue|-62,274 -60,272
+S|Southeast Sandy Boulevard|-94,-213 -91,-217
+R||114,-345 117,-343
+R||113,-347 114,-345
+R||113,-340 112,-342
+R||112,-342 110,-343
+S|Southeast Hawthorne Boulevard|-126,23 -114,23
+R||-126,23 -126,-3
+P|Northeast Couch Street|-151,-397 -178,-397
+R||555,298 555,309
+S|Southeast Division Street|555,298 659,298
+S|Southeast Stark Street|-93,-239 -98,-240
+S|Southeast Stark Street|-103,-239 -98,-239
+S|Southeast Hawthorne Boulevard|22,23 29,25
+S|Southeast Stark Street|-98,-239 -93,-239
+S|Southeast Stark Street|-98,-240 -103,-239
+R||-125,-213 -94,-213
+R||-94,-213 -72,-213
+R||306,35 306,271
+S|Southeast Hawthorne Boulevard|320,30 329,29
+M|Southeast Martin Luther King Junior Boulevard|-157,347 -157,350
+R||552,631 552,644
+R||552,644 552,667
+R||473,271 473,295 475,297
+R||-167,-107 -169,-107
+R||-204,-135 -200,-133 -179,-130
+P|Southeast Martin Luther King Junior Boulevard|-179,-130 -179,-108
+R||-3,-344 8,-344
+R||-98,-245 -98,-240
+R||-134,-55 -152,-55
+R||-188,-56 -179,-56
+S|Southeast Hawthorne Boulevard|378,29 331,29
+S|Southeast Hawthorne Boulevard|384,29 381,28
+S|Southeast Hawthorne Boulevard|380,30 384,29
+S|Southeast Hawthorne Boulevard|380,28 378,29
+S|Southeast Hawthorne Boulevard|389,29 384,29
+R||-169,-55 -163,-56
+R||-163,-56 -152,-55
+S|Southeast 12th Avenue|32,-2 33,-10
+S|Southeast 12th Avenue|32,51 33,45
+P|Southeast Powell Boulevard|609,591 589,590 524,579 470,559
+S|Southeast 26th Avenue|398,548 398,551
+P|Southeast Powell Boulevard|434,552 414,550
+P|Southeast Powell Boulevard|370,542 385,548
+P|Southeast Powell Boulevard|361,538 370,542
+P|Southeast Powell Boulevard|385,548 398,551
+P|Southeast Powell Boulevard|281,502 267,496
+S|Southeast 26th Avenue|398,551 398,566
+S|Southeast 26th Avenue|398,535 398,548
+R||479,562 478,565
+P|Southeast Powell Boulevard|666,589 655,590
+P|Southeast Powell Boulevard|677,588 666,589
+P|Southeast Powell Boulevard|636,591 627,591
+P|Southeast Powell Boulevard|621,591 609,591
+P|Southeast Powell Boulevard|648,591 636,591
+P|Southeast Powell Boulevard|595,594 609,594
+P|Southeast Powell Boulevard|555,587 589,593
+P|Southeast Powell Boulevard|544,586 555,587
+P|Southeast Powell Boulevard|478,565 520,581 534,584
+P|Southeast Powell Boulevard|398,551 459,559 478,565
+S|Southeast Hawthorne Boulevard|280,29 255,29
+R||296,23 296,29
+M|Southeast Woodward Street|-128,397 -139,400
+P|Southeast Powell Boulevard|-68,416 -72,416
+P|Southeast Powell Boulevard|-72,416 -80,416
+P|Southeast Powell Boulevard|-49,419 -27,421
+P|Southeast Powell Boulevard|-27,421 -23,422
+P|Southeast Powell Boulevard|-19,419 -23,418
+P|Southeast Powell Boulevard|46,439 31,433
+R||57,447 58,443
+S|Southeast Hawthorne Boulevard|-114,23 -99,23
+S|Southeast Hawthorne Boulevard|-13,24 6,23
+S|Southeast Madison Street|-126,-3 -134,-3
+S|Southeast Madison Street|32,-2 -13,-2
+M|Southeast Grand Avenue|-153,76 -153,50
+M|Southeast Martin Luther King Junior Boulevard|-179,-42 -179,-29
+P|Northeast Couch Street|-98,-397 -124,-397
+R||39,-344 34,-344
+P|Southeast Powell Boulevard|57,447 83,455
+P|Southeast Powell Boulevard|51,445 54,446
+P|Southeast Powell Boulevard|51,441 46,439
+R||528,643 528,650
+R||61,-2 138,-2
+R||138,-2 138,25
+S|Southeast 7th Avenue|-98,-191 -98,-187
+S|Southeast 7th Avenue|-98,-187 -98,-177
+S|Southeast 7th Avenue|-98,-161 -98,-149
+S|Southeast 7th Avenue|-98,-149 -98,-144
+S|Southeast 7th Avenue|-98,-134 -98,-118
+S|Southeast 7th Avenue|-98,-144 -98,-134
+S|Southeast 7th Avenue|-98,-17 -99,-2
+S|Southeast 7th Avenue|-99,9 -99,15
+S|Southeast 7th Avenue|-99,6 -99,9
+S|Southeast 7th Avenue|-99,58 -99,62
+R||-98,-239 -98,-233
+S|Southeast 11th Avenue|11,350 12,355
+R||-48,234 -48,274 -51,279
+R||-74,234 -48,234
+R||-19,-318 -20,-160
+S|Southeast Division Street|295,297 321,297
+S|Southeast Water Avenue|-263,158 -270,155 -277,148 -282,140 -284,129
+S|Southeast Water Avenue|-284,24 -284,29
+S|Southeast Water Avenue|-284,-56 -284,24
+R||-284,21 -259,22
+R||-259,-4 -284,-4
+R||609,591 610,608 610,667
+R||46,439 46,443
+R||294,349 294,401
+R||577,667 578,716
+P|Southeast Powell Boulevard|414,550 398,548
+P|Southeast Powell Boulevard|534,584 544,586
+P|Southeast Powell Boulevard|589,593 595,594
+P|Southeast Powell Boulevard|627,591 621,591
+P|Southeast Powell Boulevard|655,590 648,591
+P|Southeast Powell Boulevard|684,588 677,588
+P|Southeast Powell Boulevard|290,505 281,502
+R||267,509 267,583
+R||-46,-265 -47,-107
+R||-47,-107 -47,-81
+P|Southeast Powell Boulevard|704,586 684,588
+R||-98,-423 -98,-449
+R||-71,-423 -71,-476
+R||-18,-423 -18,-505
+R||-45,-370 -45,-344
+R||-98,-371 -98,-318
+R||-98,-265 -98,-245
+S|Southeast Stark Street|-204,-239 -178,-240
+R||-283,-214 -205,-213
+R||-231,-187 -283,-187
+R||60,-291 84,-291
+R||40,-317 60,-317
+R||-126,-82 -125,-161
+R||-22,260 -22,295
+R||-48,234 -22,234
+R||-126,-3 -126,-17
+R||-126,-17 -126,-82
+S|Southeast Madison Street|-110,-2 -126,-3
+S|Southeast Hawthorne Boulevard|243,25 240,25
+S|Southeast Hawthorne Boulevard|378,29 380,30
+S|Southeast Hawthorne Boulevard|381,28 380,28
+S|Southeast Hawthorne Boulevard|316,30 320,30
+S|Southeast Hawthorne Boulevard|329,29 325,28 320,28
+P|East Burnside Street|45,-370 60,-370
+R||72,452 71,491
+P|Hawthorne Bridge|-157,-2 -170,-2
+M|Southeast Grand Avenue|-151,-310 -151,-318
+M|Southeast Grand Avenue|-151,-284 -151,-292
+M|Southeast Grand Avenue|-151,-263 -151,-284
+M|Southeast Grand Avenue|-151,-239 -151,-263
+M|Southeast Grand Avenue|-152,-223 -151,-239
+M|Southeast Grand Avenue|-152,-213 -152,-223
+M|Southeast Grand Avenue|-152,-205 -152,-213
+M|Southeast Grand Avenue|-152,-187 -152,-205
+M|Southeast Grand Avenue|-152,-178 -152,-187
+M|Southeast Grand Avenue|-151,-115 -151,-135
+M|Southeast Grand Avenue|-152,-100 -152,-108
+M|Southeast Grand Avenue|-152,-55 -152,-73
+M|Southeast Grand Avenue|-152,-47 -152,-55
+M|Southeast Grand Avenue|-152,-21 -152,-29
+R||-22,260 5,260
+R||5,260 31,261
+S|Southeast Belmont Street|-155,-132 -151,-135
+S|Southeast Morrison Bridge|-155,-135 -151,-135
+P|Morrison Bridge|-304,-161 -325,-163 -341,-169
+M||-247,-131 -229,-135
+M||-283,-262 -281,-274
+R||-284,-56 -231,-56
+S|Southeast Hawthorne Boulevard|14,23 22,23
+M|Southeast Martin Luther King Junior Boulevard|-179,-87 -179,-82
+M|Southeast Martin Luther King Junior Boulevard|-179,-88 -179,-87
+M|Southeast Martin Luther King Junior Boulevard|-179,-75 -179,-56
+P|Southeast Powell Boulevard|280,505 361,538
+R||-72,-294 -72,-265
+R||-72,-315 -72,-294
+W||-119,700 -123,688 -128,667 -128,654 -134,630 -137,611 -138,588 -141,577 -142,563 -148,542 -157,523 -157,507 -163,453 -166,448 -173,416 -177,409 -179,406 -188,403 -199,378 -196,377 -198,373 -205,363 -216,367 -232,331 -232,325 -233,318 -241,295 -254,273 -256,267 -255,265 -256,255 -260,247 -266,230 -270,225 -277,213 -281,209 -287,206 -297,190 -305,173 -308,169 -310,164 -310,155 -311,151 -312,151 -313,148 -312,148 -315,136 -321,121 -330,84 -338,67 -338,56 -340,51 -338,46 -341,39 -343,22 -352,4 -353,-1 -352,-7 -353,-17 -350,-35 -351,-44 -346,-76 -338,-108 -325,-187 -321,-192 -322,-196 -320,-199 -322,-205 -322,-209 -318,-211 -308,-238 -303,-266 -306,-270 -306,-275 -296,-312 -292,-336 -291,-359 -289,-363 -286,-367 -277,-416 -277,-455 -279,-478 -283,-488 -285,-503 -285,-518 -286,-520 -292,-522 -296,-531 -298,-531 -307,-541 -334,-560 -341,-567 -343,-573 -347,-579 -351,-581 -356,-584 -360,-580 -391,-613 -387,-617 -400,-631 -410,-641 -430,-667 -449,-700 -564,-700 -556,-691 -551,-691 -550,-690 -548,-690 -507,-649 -509,-646 -503,-639 -483,-617 -480,-616 -440,-570 -439,-561 -436,-556 -436,-554 -431,-547 -422,-537 -420,-529 -413,-522 -402,-516 -388,-481 -381,-446 -371,-381 -374,-353 -373,-345 -375,-342 -380,-313 -387,-288 -440,-154 -462,-89 -461,-88 -462,-84 -464,-84 -476,-40 -477,-11 -484,1 -487,12 -486,32 -479,43 -476,51 -483,56 -484,59 -485,67 -484,81 -481,93 -476,105 -466,124 -464,126 -454,130 -450,134 -448,139 -445,153 -443,170 -432,193 -430,207 -421,221 -418,228 -412,232 -409,236 -409,240 -401,249 -397,259 -395,271 -390,286 -371,326 -367,340 -351,380 -349,384 -347,391 -342,400 -336,417 -330,429 -323,483 -325,487 -335,488 -336,497 -325,500 -322,506 -322,519 -322,524 -325,529 -331,557 -329,573 -330,592 -335,626 -337,628 -340,639 -338,644 -344,658 -346,672 -349,675 -357,700 -119,700

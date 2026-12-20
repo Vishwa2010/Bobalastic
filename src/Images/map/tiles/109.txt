@@ -1,0 +1,431 @@
+R||-276,-345 -360,-344
+R||-6,-355 60,-356
+R||180,53 309,51
+R||30,-250 31,-168
+R||1,199 -133,201
+R||-133,206 -200,207
+R||61,-250 58,-562
+R||314,-343 453,-344
+R||130,-213 181,-215
+R||-360,290 -360,318 -359,320
+R||-6,-386 -141,-384
+R||-75,-427 -142,-425
+R||-131,357 -58,357
+R||-174,-246 -176,-481
+R||247,288 310,287
+R||195,-311 242,-288
+S|South Myrtle Avenue|-4,-167 -2,-8
+R||3,383 180,382
+S|East Duarte Road|42,458 163,457
+R||179,275 191,275 198,278 227,278
+R||-207,-283 -275,-282
+R||-69,-6 -271,-3
+R||-413,5 -449,5 -481,2 -606,4
+R||0,73 134,71
+R||-1,114 67,113
+R||179,117 309,115
+R||1,244 -132,245
+R||134,89 179,89
+R||180,84 309,82
+R||30,-250 24,-653
+R||224,-215 224,-155
+R||-376,-224 -372,-42
+R||228,-335 322,-521 328,-527 352,-538 365,-537
+R||-4,-167 -33,-168 -71,-167
+R||244,-51 245,16
+R||61,-250 68,150
+R||73,352 73,382
+R||310,188 378,187 380,186 380,183 380,175 383,169
+R||1,188 176,189 184,187 275,184
+R||255,-252 255,-314
+R||-68,74 -71,-167
+R||-58,357 -58,375 -56,391 -56,403 -59,410
+R||3,425 67,426 88,418 105,418
+R||-134,76 -138,-125 -138,-165
+R||164,-251 163,-354 160,-365
+R||181,-405 182,-403 181,-377 171,-368 160,-365 158,-371 158,-405 181,-405
+R||-460,-210 -425,-211 -423,-209 -420,-126 -423,-123 -445,-123
+R||-464,-242 -464,-220 -463,-215 -449,-196 -447,-190 -446,-128 -442,-107 -440,-80 -440,-78 -438,-78
+R||-134,76 -604,82
+R||179,221 275,220
+R||1,221 73,222
+R||73,225 179,224
+R||198,-350 258,-320
+R||-208,-245 -207,-283 -212,-560 -211,-565 -201,-571 -199,-576 -189,-582 -185,-590 -177,-591 -178,-594 -180,-595 -188,-596 -191,-595 -194,-591 -199,-589 -207,-589 -212,-591 -213,-593 -219,-617 -219,-624 -211,-638 -209,-640 -197,-638 -194,-639 -185,-646 -181,-646 -174,-642 -166,-643 -163,-645 -159,-648 -153,-656 -137,-667 -141,-674 -139,-680 -115,-687 -102,-688 -93,-691 -88,-694 -69,-714
+R||-73,-247 -78,-618
+R||-3,-88 311,-93
+R||311,-82 476,-83
+S|North Magnolia Avenue|-140,-246 -145,-594
+R||-5,-248 -6,-353 -8,-452 -11,-646 -9,-657 -12,-665 -15,-668 -21,-671 -28,-673 -35,-678 -55,-698 -69,-714
+S|Shamrock Avenue|310,-244 311,-82
+R||267,-253 268,-92
+R||-334,157 -333,154 -332,148 -333,98 -334,82 -336,79
+R||-107,-247 -108,-384
+R||-265,439 -129,416
+R||311,-217 476,-217
+R||-360,290 -361,287 -363,286 -378,281 -456,282
+R||1,286 -58,287 -62,286 -132,287
+R||-199,290 -253,290
+R||-1,33 -271,37
+R||-271,31 -374,30
+R||-412,53 -605,55
+R||227,-399 207,-407 206,-422 208,-428 222,-429
+R||-275,-244 -279,-530
+S|East Foothill Boulevard|141,-251 313,-253
+R||-274,98 -405,99
+R||129,-251 135,149
+R||279,184 275,184 275,288
+R||-320,-244 -322,-410
+R||123,-649 129,-262
+S|Grand Avenue|196,-252 195,-327 198,-350 201,-358 207,-368 236,-415 253,-456 268,-500 270,-513 268,-523 238,-585 233,-595 221,-603 216,-604 208,-605
+R||313,-253 314,-259 315,-295 314,-423 313,-431
+R||-70,-126 -4,-127
+R||-273,-127 -373,-125
+R||98,-250 94,-563
+R||292,-253 290,-386
+R||-392,-243 -394,-379
+S|West Colorado Boulevard|-272,-43 -451,-40
+S|Mountain Avenue|447,-220 448,-101
+S|East Evergreen Avenue|3,352 16,352
+R||-1,33 180,30
+R||311,-149 448,-151
+R||315,-295 426,-297
+S|East Colorado Boulevard|-2,-47 65,-48
+R||-270,59 -411,61
+S|West Duarte Road|2,456 -29,457 -35,459
+R||-266,322 -270,320 -356,321 -359,320
+R||-2,-8 311,-12
+R||1,255 175,255 179,254 273,253 278,252 310,251
+R||310,234 355,234
+R||-413,-41 -410,128
+R||-3,-88 -70,-86
+R||-4,-127 311,-132
+R||311,-116 448,-117
+R||44,382 45,426
+R||20,288 137,288 154,282 179,282
+R||-359,-243 -361,-391
+R||-4,-167 130,-169
+R||311,-183 447,-183
+R||130,-175 181,-176
+R||-208,-245 -203,16 -202,117
+R||-24,461 -24,525 -26,536
+R||-71,-204 -139,-203
+R||-39,-248 -45,-625
+R||-275,128 -405,130
+R||224,-252 360,-525 365,-537
+R||-312,321 -311,305
+R||0,382 -130,383
+S|West Central Avenue|2,322 -11,321
+M||31,353 49,349 77,348
+M||196,333 182,331
+M||234,341 305,345
+R||-275,-244 -272,-43
+P|West Huntington Drive|-200,155 -212,155
+P|Huntington Drive|68,155 163,153
+P|Huntington Drive|447,186 421,182 394,173
+M|Foothill Freeway|-260,305 -274,299
+M|Foothill Freeway|-306,286 -367,262 -388,252 -403,242
+M|Foothill Freeway|-144,333 -170,332 -191,328
+M|Foothill Freeway|-274,307 -260,312
+M|Foothill Freeway|-402,251 -387,260 -362,272 -274,307
+M|Foothill Freeway|-260,312 -198,334 -168,339 -148,339
+M|Foothill Freeway|314,333 305,333
+M|Foothill Freeway|305,342 314,342
+M|Foothill Freeway|314,342 370,341
+M||305,345 314,346
+M||361,328 314,333
+M|Foothill Freeway|305,333 196,333
+M|Foothill Freeway|182,341 234,341
+M|Foothill Freeway|174,341 182,341
+M|Foothill Freeway|182,333 174,333
+M|Foothill Freeway|174,333 5,333
+R||-274,-202 -375,-201
+R||-139,-205 -274,-203
+R||-272,-80 -438,-78
+R||-1,114 -269,118
+R||-201,159 -201,172
+R||-271,-8 -413,-6
+R||-376,15 -374,12 -366,8 -348,3 -271,2
+R||-336,79 -338,82 -337,129 -337,154 -334,157
+R||-138,-165 -374,-162
+R||-70,-86 -272,-83
+R||310,32 180,34
+R||448,13 432,4 416,-2 378,-13 357,-17 338,-18 311,-18
+R||179,149 179,153
+R||181,-215 311,-217
+R||279,184 310,184
+R||73,150 73,321
+R||-131,357 -156,357 -177,354 -225,338 -266,322
+R||-70,-126 -273,-123
+M|Foothill Freeway|370,334 314,333
+M||182,331 174,331
+M||174,331 126,327 77,327 43,322
+R||253,-456 -8,-452
+M|Foothill Freeway|5,333 -4,333
+M|Foothill Freeway|-4,333 -129,333
+M|Foothill Freeway|5,341 174,341
+M|Foothill Freeway|-4,341 5,341
+S|West Foothill Boulevard|-281,-244 -444,-242
+M||-58,326 -129,330
+R||-131,346 -130,377
+R||-131,328 -131,346
+G||-372,11 -373,5 -359,-1 -359,-5 -274,-7 -273,1 -348,3 -361,6 -372,11
+S|East Central Avenue|43,322 20,322
+S|West Central Avenue|-200,316 -266,290
+S|West Evergreen Avenue|-18,352 0,352
+P|Huntington Drive|381,173 403,182 416,186 430,188
+P|Huntington Drive|179,149 83,150
+S|Shamrock Avenue|310,170 310,321
+S|Royal Oaks Drive|309,51 313,52 569,51
+S|Shamrock Avenue|309,51 309,136
+S|East Foothill Boulevard|313,-253 433,-255
+S|Shamrock Avenue|311,-82 311,-52
+S|South Mayflower Avenue|-268,188 -266,322
+R||-272,-43 -268,144
+S|South Mayflower Avenue|-268,156 -268,160
+P|West Huntington Drive|-268,160 -227,159
+G||314,-80 443,-81 443,4 440,5 417,-5 378,-16 357,-19 338,-21 314,-21 314,-80
+S|Shamrock Avenue|311,-52 309,51
+G||-67,-164 -67,-130 -8,-130 -8,-150 -8,-164 -9,-165 -67,-164
+S|East Central Avenue|310,321 208,322
+S|East Central Avenue|320,320 310,321
+S|South Myrtle Avenue|3,383 3,345
+R||-412,27 -442,26
+S|East Duarte Road|2,461 25,461 42,458
+R||42,521 42,458
+S|West Duarte Road|-35,459 -24,461 -17,461
+R||67,113 135,112
+P|Huntington Drive|83,150 73,150
+P|Huntington Drive|73,150 18,151
+R||68,150 68,155
+M||-11,321 -32,324
+P|Huntington Drive|1,157 55,155
+P|Huntington Drive|55,155 68,155
+P|Huntington Drive|18,151 1,152
+P|Huntington Drive|179,153 294,152
+P|Huntington Drive|195,149 179,149
+P|Huntington Drive|163,153 179,153
+P|Huntington Drive|309,147 195,149
+P|West Huntington Drive|-191,155 -200,155
+P|West Huntington Drive|-52,152 -66,153
+P|West Huntington Drive|-219,155 -225,155
+P|West Huntington Drive|-24,157 1,157
+P|West Huntington Drive|-147,158 -134,158
+P|West Huntington Drive|-66,153 -118,154
+P|West Huntington Drive|-67,157 -24,157
+P|West Huntington Drive|-118,154 -134,154
+P|West Huntington Drive|-134,158 -81,157
+P|West Huntington Drive|-81,157 -67,157
+P|West Huntington Drive|-225,155 -254,156
+P|West Huntington Drive|1,152 -52,152
+P|West Huntington Drive|-134,154 -187,155
+P|West Huntington Drive|-286,160 -268,160
+P|West Huntington Drive|-410,158 -434,158
+P|West Huntington Drive|-436,163 -434,163
+P|West Huntington Drive|-254,156 -268,156
+P|West Huntington Drive|-349,162 -347,162
+P|West Huntington Drive|-347,162 -334,162
+P|West Huntington Drive|-448,163 -436,163
+P|West Huntington Drive|-395,158 -399,158
+P|West Huntington Drive|-268,156 -317,157
+P|West Huntington Drive|-317,157 -334,157
+P|West Huntington Drive|-423,163 -410,162
+P|West Huntington Drive|-399,158 -410,158
+P|West Huntington Drive|-334,157 -395,158
+P|West Huntington Drive|-334,162 -286,160
+P|West Huntington Drive|-410,162 -349,162
+S|East Foothill Boulevard|52,-250 61,-250
+S|East Foothill Boulevard|-5,-248 9,-249
+S|East Foothill Boulevard|61,-250 69,-250
+S|East Foothill Boulevard|20,-249 30,-250
+S|West Foothill Boulevard|-208,-245 -215,-245
+S|West Foothill Boulevard|-140,-246 -131,-246
+S|West Foothill Boulevard|-56,-247 -73,-247
+S|West Foothill Boulevard|-215,-245 -264,-245
+S|West Foothill Boulevard|-5,-248 -20,-248
+S|West Foothill Boulevard|-264,-245 -275,-244
+S|West Foothill Boulevard|-199,-245 -208,-245
+S|West Foothill Boulevard|-140,-246 -146,-246
+S|West Foothill Boulevard|-81,-247 -73,-247
+S|West Foothill Boulevard|-275,-244 -281,-244
+S|West Foothill Boulevard|-20,-248 -56,-247
+S|West Foothill Boulevard|-148,-246 -199,-245
+S|West Foothill Boulevard|-131,-246 -81,-247
+S|East Foothill Boulevard|129,-251 141,-251
+S|East Foothill Boulevard|30,-250 39,-250
+S|East Foothill Boulevard|39,-250 52,-250
+S|East Foothill Boulevard|120,-251 129,-251
+S|East Foothill Boulevard|9,-249 20,-249
+S|East Foothill Boulevard|69,-250 120,-251
+S|South Myrtle Avenue|2,322 1,176
+S|South Myrtle Avenue|3,444 3,430
+S|South Myrtle Avenue|2,456 2,461
+S|South Myrtle Avenue|-2,106 -1,114
+S|South Myrtle Avenue|2,456 3,453 3,444
+S|South Myrtle Avenue|2,461 1,473
+S|South Myrtle Avenue|-1,137 -1,147 1,152
+S|South Myrtle Avenue|0,73 -2,77 -2,94
+S|South Myrtle Avenue|1,114 1,94
+S|South Myrtle Avenue|-1,64 0,73
+S|South Myrtle Avenue|2,121 1,114
+S|South Myrtle Avenue|-1,33 -1,40
+S|South Myrtle Avenue|-1,114 -1,137
+S|South Myrtle Avenue|-1,40 -1,53
+S|South Myrtle Avenue|1,83 1,77 0,73
+S|South Myrtle Avenue|1,152 2,147 2,121
+S|South Myrtle Avenue|-3,-197 -4,-210
+S|South Myrtle Avenue|-2,-8 -2,3
+S|South Myrtle Avenue|-6,-177 -5,-171 -4,-167
+S|South Myrtle Avenue|-2,3 -1,33
+S|South Myrtle Avenue|-4,-167 -3,-171 -3,-197
+S|South Myrtle Avenue|-4,-210 -4,-243 -5,-248
+S|South Myrtle Avenue|-5,-248 -7,-243 -6,-210
+S|East Central Avenue|14,322 2,322
+S|West Duarte Road|16,457 2,456
+S|West Duarte Road|-83,458 -35,459
+S|West Duarte Road|-17,461 2,461
+S|West Duarte Road|30,457 22,457
+S|South California Avenue|179,188 179,307
+S|South California Avenue|180,342 180,336
+S|South California Avenue|180,336 180,322
+R||179,153 179,188
+S|South California Avenue|180,353 180,342
+R||180,-50 179,149
+S|South California Avenue|180,443 180,353
+S|South Mayflower Avenue|-268,178 -268,180
+S|South Mayflower Avenue|-268,160 -268,178
+R||-268,144 -268,156
+P|Huntington Drive|383,169 360,157 336,149 326,148
+P|Huntington Drive|294,152 309,151
+P|Huntington Drive|394,173 383,169
+P|Huntington Drive|369,166 381,173
+P|Huntington Drive|358,161 369,166
+P|Huntington Drive|346,156 358,161
+P|Huntington Drive|326,148 309,147
+P|Huntington Drive|309,151 324,152 346,156
+S|Mountain Avenue|447,-83 447,-65
+S|Mountain Avenue|448,-101 447,-83
+S|Mountain Avenue|448,66 447,160
+S|Mountain Avenue|448,13 448,22
+S|Mountain Avenue|447,-65 448,13
+S|Mountain Avenue|448,27 448,52
+S|Mountain Avenue|448,22 448,27
+S|Shamrock Avenue|313,-253 310,-247 310,-244
+S|Shamrock Avenue|309,151 310,170
+S|Shamrock Avenue|309,136 309,147
+S|Shamrock Avenue|309,147 309,151
+S|East Central Avenue|380,320 374,319 320,320
+S|East Central Avenue|322,323 310,321
+S|Mountain Avenue|448,52 448,66
+S|East Central Avenue|369,321 361,323 322,323
+R||191,-423 191,-455
+G||156,91 155,114 178,115 179,91 156,91
+G||178,-127 159,-127 159,-105 178,-105 178,-127
+S|South California Avenue|179,307 176,322
+S|South California Avenue|180,322 179,307
+M|Foothill Freeway|-129,340 -117,340
+M|Foothill Freeway|-135,340 -129,340
+M||-129,330 -135,330
+M||-135,330 -144,333
+M|Foothill Freeway|-129,333 -135,333
+M|Foothill Freeway|-135,333 -144,333
+M||-117,340 -108,344 -41,350
+R||-79,430 -81,436 -89,447 -91,457
+R||-138,-165 -140,-246
+R||-71,-167 -138,-165
+R||-73,-247 -71,-167
+R||-66,153 -68,74
+R||-58,321 -59,299 -60,291 -64,282 -65,273 -66,153
+R||-68,74 -134,76
+R||0,73 -68,74
+R||-134,76 -134,154
+R||-134,158 -131,321
+S|South Myrtle Avenue|1,157 1,152
+P|West Huntington Drive|-434,163 -423,163
+P|West Huntington Drive|-434,158 -446,158
+R||-2,-8 -69,-6
+S|South Mayflower Avenue|-267,367 -267,373 -265,374
+S|South Mayflower Avenue|-265,374 -265,439
+S|South Mayflower Avenue|-265,374 -264,373 -264,368
+S|South Mayflower Avenue|-264,360 -264,349 -265,347
+S|South Mayflower Avenue|-267,362 -267,367
+S|East Evergreen Avenue|16,352 31,353
+S|South Mayflower Avenue|-265,347 -267,349 -267,362
+S|South Myrtle Avenue|0,382 -1,431
+S|South Myrtle Avenue|-1,431 -1,444
+S|South Myrtle Avenue|-1,444 -1,453 2,456
+M|Foothill Freeway|196,333 182,333
+W||479,-81 477,-81 476,-33 473,-16 468,2 452,36 452,43 468,9 475,-13 479,-37 479,-81
+W||444,60 442,57 428,89 430,89 431,90 444,60
+W||427,93 407,151 401,173 403,174 415,134 429,94 427,93
+W||378,283 380,283 386,241 401,183 399,182 387,227 382,253 378,283
+R||-58,357 -18,352
+R||-130,383 -129,416
+R||-130,377 -130,383
+M||77,348 103,347
+M||103,347 141,346 174,341
+S|West Foothill Boulevard|-146,-246 -148,-246
+M||-32,324 -58,326
+S|East Central Avenue|208,322 176,322
+S|East Central Avenue|161,322 73,321 43,322
+S|South California Avenue|176,322 176,435
+S|East Central Avenue|176,322 161,322
+M||-41,350 -18,352
+M|Foothill Freeway|234,341 305,342
+M|Foothill Freeway|-148,339 -135,340
+R||129,-262 129,-251
+S|South Myrtle Avenue|-6,-210 -6,-177
+S|East Evergreen Avenue|31,353 168,353
+S|East Evergreen Avenue|168,353 199,353
+S|East Evergreen Avenue|199,353 300,353
+S|East Evergreen Avenue|300,353 310,353
+S|Shamrock Avenue|310,332 310,353
+S|South Myrtle Avenue|2,322 -1,325 -1,329
+S|South Myrtle Avenue|-1,329 0,352
+S|West Evergreen Avenue|0,352 3,352
+S|South Myrtle Avenue|0,352 0,367
+R||3,383 0,382
+S|South Myrtle Avenue|0,367 0,382
+S|West Colorado Boulevard|-462,-40 -509,-40
+S|West Colorado Boulevard|-458,-40 -462,-40
+S|West Colorado Boulevard|-456,-40 -458,-40
+S|West Colorado Boulevard|-451,-40 -456,-40
+S|South Myrtle Avenue|3,430 3,401
+S|South Myrtle Avenue|3,401 3,383
+S|South Myrtle Avenue|3,345 3,324 2,322
+S|West Central Avenue|-11,321 -58,321
+S|West Duarte Road|42,458 30,457
+S|West Duarte Road|22,457 16,457
+P|West Huntington Drive|-227,159 -201,159
+P|West Huntington Drive|-201,159 -186,159
+P|West Huntington Drive|-186,159 -147,158
+P|West Huntington Drive|-187,155 -191,155
+P|West Huntington Drive|-212,155 -219,155
+R||-201,172 -199,256 -199,313 -200,316
+R||-129,416 -129,457
+S|South Myrtle Avenue|1,176 1,157
+R||-334,157 -334,162
+R||-134,154 -134,158
+S|West Colorado Boulevard|-2,-47 -272,-43
+S|East Colorado Boulevard|65,-48 180,-50
+S|East Colorado Boulevard|180,-50 311,-52
+R||181,-251 180,-50
+S|West Central Avenue|-58,321 -131,321
+R||-131,321 -131,328
+S|East Central Avenue|20,322 14,322
+S|South Mayflower Avenue|-268,180 -268,188
+S|South Mayflower Avenue|-264,368 -264,360
+M|Foothill Freeway|-117,340 -4,341
+R||224,-155 224,-148
+R||224,-148 224,-91
+S|Shamrock Avenue|310,321 310,332
+M|Foothill Freeway|-191,328 -210,323 -260,305
+M|Foothill Freeway|-274,299 -306,286
+S|South Mayflower Avenue|-266,322 -265,347
+S|West Central Avenue|-131,321 -167,322 -183,320 -200,316
+S|South Myrtle Avenue|-2,94 -2,106
+S|South Myrtle Avenue|1,94 1,83
+S|South Myrtle Avenue|-1,53 -1,64
+R||-410,128 -410,136
+R||-410,136 -409,279 -407,308
+R||-376,-243 -376,-224

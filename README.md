@@ -47,7 +47,7 @@ java Main
 | Overriding | `getTypeCode`, `getMenuNote`, `getUnitPrice`, `toFileLine`, `draw`, `getFee`, `onShow`, `onHide`, `drawScreen`, `drawOverlay`, `paint`, `addNotify`, `toString` |
 | PriorityQueue + Comparable | `OrderManager`, `Order.compareTo` (see below) |
 | TreeMap of reviews, highest first | `ReviewManager` (`TreeMap<Integer, ArrayList<Review>>` with `Collections.reverseOrder()`) |
-| Circular linked list of mini drinks | `MiniDrink` (each node has `next`, the last points back to the first), built and walked in `TiltShowcase` |
+`TiltShowcase` |
 | javax.swing.Timer inside the welcome screen | `WelcomePanel` implements `ActionListener`; positions update inside paint. `BasePanel` has a second short-lived timer for scroll easing |
 | SHA-256 password hashing | `PasswordUtil.hashPassword`, used by the staff passcode screen `LoginPanel` |
 | Flavor photo preview | `FlavorPreview` |
@@ -94,7 +94,3 @@ Figtree, under the SIL Open Font License (`OFL.txt`), from https://github.com/er
 
 ## Things to check before you submit
 
-* **Course notes.** The notes weren't available to me, so I built to the rules as written. These classes or methods may not be in your notes, and each one is easy to swap out: `HashMap`, `Collections.reverseOrder()`, `Scanner` (for reading files), `SimpleDateFormat`, `GradientPaint`, `BasicStroke`, `Polygon`, `Graphics2D.rotate`/`AffineTransform` (spinning mini drinks), `ImageIO.read(getClass().getResource(...))`, `FontMetrics`, `MouseWheelListener`, `MouseMotionListener`, `Font.createFont`, `Path2D`, `Area`, `AlphaComposite`, `Cursor`.
-* **"AI" flavor images.** A Java program that only uses course concepts can't call an image-generating AI model, and every flavor combination would need its own image. So `FlavorPreview` recolors the real menu photo pixel by pixel: it finds the drink inside the cup, keeps the photo's shading, boba pearls and ice, and blends in the flavor's color (two flavors become a layered drink, top and bottom). It's still the real photo and isn't animated.
-* **Menu text I filled in.** The Bobablastic site lists names and prices but no allergens, no topping list, and no descriptions for some drinks. I wrote the allergen lists, the ingredients, the topping options (one included), the end of the Blended Tea flavor list (the site cuts it off after Passion Fruit), and the descriptions for Earth Milk Tea, the Butterfly drinks, the Frappés, Cookie & Vanilla, Creamsicle and Ice Cream Float. Treat these as placeholders.
-* **Tax and fees.** Tax is 8.25% (Texas state plus local). Delivery is a flat $4.99 with a 35 to 45 minute estimate.

@@ -49,7 +49,12 @@ public class ReceiptPanel extends CustomerPanel implements MouseListener, KeyLis
         int w = 440;
         int top = 96;
         int lines = Math.min(order.getItems().size(), 6);
-        int bottom = top + 360 + lines * 36;
+        int bottom = top + 360;
+        for (int i = 0; i < lines; i++) {
+            String options = order.getItems().get(i).getOptionText();
+            bottom += Math.max(36, 20 + 16 * lineCount(getFontMetrics(Theme.SMALL), options, 320));
+        }
+        setContentHeight(bottom + 40);
         // paper with a torn, zigzag bottom edge
         Polygon paper = new Polygon();
         paper.addPoint(x, top);
@@ -92,8 +97,8 @@ public class ReceiptPanel extends CustomerPanel implements MouseListener, KeyLis
             drawRight(g, FileHelper.money(line.getLineTotal()), right, y);
             g.setFont(Theme.SMALL);
             g.setColor(Theme.MUTED);
-            g.drawString(fit(g, line.getOptionText(), 320), cx + 20, y + 16);
-            y += 36;
+            int after = drawWrapped(g, line.getOptionText(), cx + 20, y + 16, 320, 16);
+            y = Math.max(y + 36, after + 4);
         }
         if (order.getItems().size() > lines) {
             g.drawString("+ " + (order.getItems().size() - lines) + " more lines", cx, y);

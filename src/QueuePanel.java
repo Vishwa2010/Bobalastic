@@ -130,9 +130,11 @@ public class QueuePanel extends BusinessPanel implements MouseListener, KeyListe
         int y = top + (delivery ? 96 : 74);
         int shown = 0;
         for (CartItem line : order.getItems()) {
-            if (shown == 6) {
+            g.setFont(Theme.SMALL);
+            int height = 23 + 17 * lineCount(g.getFontMetrics(), line.getOptionText(), 420);
+            if (y + height > 560) {
                 g.setFont(Theme.SMALL);
-                g.drawString("+ " + (order.getItems().size() - 6) + " more lines", x, y);
+                g.drawString("+ " + (order.getItems().size() - shown) + " more lines", x, y);
                 y += 22;
                 break;
             }
@@ -141,8 +143,8 @@ public class QueuePanel extends BusinessPanel implements MouseListener, KeyListe
             g.drawString(line.getQuantity() + " \u00d7 " + line.getItemName(), x, y);
             g.setFont(Theme.SMALL);
             g.setColor(Theme.INK_SOFT);
-            g.drawString(fit(g, line.getOptionText(), 440), x + 22, y + 17);
-            y += 40;
+            drawWrapped(g, line.getOptionText(), x + 22, y + 17, 420, 17);
+            y += height;
             shown++;
         }
         y += 4;

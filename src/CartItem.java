@@ -22,7 +22,10 @@ public class CartItem {
         this.flavors = flavors;
         this.topping = topping;
         this.choice = choice;
-        this.unitPrice = item.getUnitPrice(flavors);
+        this.unitPrice = item.getUnitPrice(flavors) + MenuItem.toppingCharge(topping);
+        if (choice.startsWith("Topping: ")) {          // dippers choose their toppings here
+            this.unitPrice += MenuItem.toppingCharge(choice.substring("Topping: ".length()));
+        }
         this.isDrink = item instanceof Drink;
     }
 

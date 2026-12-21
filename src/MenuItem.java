@@ -48,6 +48,19 @@ public abstract class MenuItem {
         return price;
     }
 
+    /** The first topping is included; each one after it costs this much. */
+    public static final double EXTRA_TOPPING = 0.75;
+
+    /** How many real toppings are in text such as "Tapioca boba, Lychee jelly". */
+    public static int countToppings(String toppings) {
+        if (toppings.length() == 0 || toppings.equals("No topping") || toppings.equals("Plain")) return 0;
+        return toppings.split(", ").length;
+    }
+
+    public static double toppingCharge(String toppings) {
+        return Math.max(0, countToppings(toppings) - 1) * EXTRA_TOPPING;
+    }
+
     public boolean hasChoice() {
         return choiceOptions != null && choiceOptions.length > 0;
     }

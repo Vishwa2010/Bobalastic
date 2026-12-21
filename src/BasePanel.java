@@ -499,6 +499,22 @@ public abstract class BasePanel extends JPanel implements MouseWheelListener, Mo
         return y;
     }
 
+    /** How many lines drawWrapped will use for this text. */
+    public static int lineCount(FontMetrics fm, String text, int maxWidth) {
+        int lines = 1;
+        String line = "";
+        for (String word : text.split(" ")) {
+            String test = line.length() == 0 ? word : line + " " + word;
+            if (fm.stringWidth(test) > maxWidth && line.length() > 0) {
+                lines++;
+                line = word;
+            } else {
+                line = test;
+            }
+        }
+        return lines;
+    }
+
     /** Cuts text to fit a width and adds "..." if it was too long. */
     public static String fit(Graphics2D g, String text, int maxWidth) {
         FontMetrics fm = g.getFontMetrics();

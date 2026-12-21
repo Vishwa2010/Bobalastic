@@ -84,20 +84,6 @@ public class ItemPanel extends CustomerPanel implements MouseListener, KeyListen
         checkoutButton.moveTo(LEFT + 364, quantityY);
     }
 
-    private int lineCount(FontMetrics fm, String text, int width) {
-        int lines = 1;
-        int lineWidth = 0;
-        for (String word : text.split(" ")) {
-            int w = fm.stringWidth(word + " ");
-            if (lineWidth + w > width && lineWidth > 0) {
-                lines++;
-                lineWidth = 0;
-            }
-            lineWidth += w;
-        }
-        return lines;
-    }
-
     /** Places chips left to right, wrapping to a new row. Returns the y below the last row. */
     private int layoutChips(ArrayList<ChipButton> chips, String[] labels, int y, java.awt.Color accent) {
         FontMetrics fm = getFontMetrics(Theme.SMALL_BOLD);
@@ -144,7 +130,7 @@ public class ItemPanel extends CustomerPanel implements MouseListener, KeyListen
         g.drawString(fit(g, item.getName(), RIGHT - LEFT), LEFT, 136);
         g.setFont(Theme.HEADING);
         g.setColor(Theme.RED);
-        String price = FileHelper.money(item.getUnitPrice(pickedFlavors));
+        String price = FileHelper.money(buildLine(1).getUnitPrice());
         g.drawString(price, LEFT, 164);
         if (item.isLimitedEdition()) {
             g.setFont(Theme.SMALL_BOLD);
@@ -168,7 +154,9 @@ public class ItemPanel extends CustomerPanel implements MouseListener, KeyListen
         g.setFont(Theme.SMALL_BOLD);
         g.setColor(Theme.INK_SOFT);
         if (item.hasChoice()) {
-            g.drawString(item.getChoiceLabel(), LEFT, choiceLabelY);
+            g.drawString(item.getChoiceLabel().equals("Topping")
+                    ? "Toppings: first one included, +" + FileHelper.money(MenuItem.EXTRA_TOPPING) + " each extra"
+                    : item.getChoiceLabel(), LEFT, choiceLabelY);
         }
         if (item instanceof Drink) {
             Drink drink = (Drink) item;
@@ -182,7 +170,7 @@ public class ItemPanel extends CustomerPanel implements MouseListener, KeyListen
                 g.setFont(Theme.SMALL_BOLD);
                 g.setColor(Theme.INK_SOFT);
             }
-            g.drawString("Pick a topping (one is included)", LEFT, toppingLabelY);
+            g.drawString("Toppings: first one included, +" + FileHelper.money(MenuItem.EXTRA_TOPPING) + " each extra", LEFT, toppingLabelY);
         }
         for (ChipButton chip : choiceChips) chip.draw(g);
         for (ChipButton chip : flavorChips) chip.draw(g);
@@ -195,7 +183,7 @@ public class ItemPanel extends CustomerPanel implements MouseListener, KeyListen
         g.drawString(String.valueOf(quantity), LEFT + 54, quantityY + 32);
         addButton.setEnabled(!item.isOutOfStock());
         addButton.setLabel(item.isOutOfStock() ? "Out of stock"
-                : "Add " + quantity + " for " + FileHelper.money(item.getUnitPrice(pickedFlavors) * quantity));
+                : "Add " + quantity + " for " + FileHelper.money(buildLine(quantity).getLineTotal()));
         addButton.draw(g);
         checkoutButton.setVisible(app.getCartCount() > 0);
         checkoutButton.draw(g);
@@ -232,11 +220,38 @@ public class ItemPanel extends CustomerPanel implements MouseListener, KeyListen
         for (ChipButton chip : chips) chip.setSelected(chip == picked);
     }
 
-    private String selectedLabel(ArrayList<ChipButton> chips) {
-        for (ChipButton chip : chips) {
-            if (chip.isSelected()) return chip.getLabel();
+    /** Any number of toppings can be on. "none" turns the others off, and comes back if all are off. */
+    private void toggleTopping(ArrayList<ChipButton> chips, ChipButton picked, String none) {
+        if (picked.getLabel().equals(none)) {
+            selectOnly(chips, picked);
+            return;
         }
-        return "";
+        picked.setSelected(!picked.isSelected());
+        boolean any = false;
+        for (ChipButton chip : chips) {
+            if (chip.getLabel().equals(none)) chip.setSelected(false);
+            else if (chip.isSelected()) any = true;
+        }
+        for (ChipButton chip : chips) {
+            if (chip.getLabel().equals(none)) chip.setSelected(!any);
+        }
+    }
+
+    /** The cart line for what is picked right now, so the price shown is the price charged. */
+    private CartItem buildLine(int count) {
+        if (!(item instanceof Drink) && !item.hasChoice()) return new CartItem(item, count);
+        String choice = item.hasChoice() ? item.getChoiceLabel() + ": " + selectedLabel(choiceChips) : "";
+        String topping = item instanceof Drink ? selectedLabel(toppingChips) : "";
+        return new CartItem(item, count, new ArrayList<String>(pickedFlavors), topping, choice);
+    }
+
+    /** Every selected chip's label, separated by commas. */
+    private String selectedLabel(ArrayList<ChipButton> chips) {
+        ArrayList<String> labels = new ArrayList<String>();
+        for (ChipButton chip : chips) {
+            if (chip.isSelected()) labels.add(chip.getLabel());
+        }
+        return String.join(", ", labels);
     }
 
     private void addToOrder() {
@@ -251,14 +266,7 @@ public class ItemPanel extends CustomerPanel implements MouseListener, KeyListen
             messageIsError = true;
             return;
         }
-        String choice = item.hasChoice() ? item.getChoiceLabel() + ": " + selectedLabel(choiceChips) : "";
-        String topping = item instanceof Drink ? selectedLabel(toppingChips) : "";
-        CartItem line;
-        if (item instanceof Drink || item.hasChoice()) {
-            line = new CartItem(item, quantity, new ArrayList<String>(pickedFlavors), topping, choice);
-        } else {
-            line = new CartItem(item, quantity);
-        }
+        CartItem line = buildLine(quantity);
         app.getCart().add(line);
         message = "Added to your order.";
         messageIsError = false;
@@ -278,10 +286,15 @@ public class ItemPanel extends CustomerPanel implements MouseListener, KeyListen
             if (chip.contains(x, y)) toggleFlavor(chip);
         }
         for (ChipButton chip : choiceChips) {
-            if (chip.contains(x, y)) selectOnly(choiceChips, chip);
+            if (!chip.contains(x, y)) continue;
+            if (item.getChoiceLabel().equals("Topping")) {
+                toggleTopping(choiceChips, chip, "Plain");
+            } else {
+                selectOnly(choiceChips, chip);
+            }
         }
         for (ChipButton chip : toppingChips) {
-            if (chip.contains(x, y)) selectOnly(toppingChips, chip);
+            if (chip.contains(x, y)) toggleTopping(toppingChips, chip, "No topping");
         }
         if (minusChip.contains(x, y)) quantity = Math.max(1, quantity - 1);
         if (plusChip.contains(x, y)) quantity = Math.min(9, quantity + 1);

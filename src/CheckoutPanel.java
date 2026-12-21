@@ -121,15 +121,16 @@ public class CheckoutPanel extends CustomerPanel implements MouseListener, KeyLi
             drawRight(g, FileHelper.money(line.getLineTotal()), 560, y);
             g.setFont(Theme.SMALL);
             g.setColor(Theme.MUTED);
-            g.drawString(fit(g, line.getOptionText(), 470), 48, y + 22);
+            int extra = (lineCount(g.getFontMetrics(), line.getOptionText(), 470) - 1) * 18;
+            drawWrapped(g, line.getOptionText(), 48, y + 22, 470, 18);
             Rectangle remove = new Rectangle(584, y - 15, 60, 22);
             if (isHover(remove)) BobaButton.markPointerOver();
             g.setColor(isHover(remove) ? Theme.TOMATO : Theme.MUTED);
             g.drawString("Remove", 588, y);
             removeBoxes.add(remove);
             g.setColor(Theme.LINE);
-            g.drawLine(48, y + 40, 640, y + 40);
-            y += 68;
+            g.drawLine(48, y + 40 + extra, 640, y + 40 + extra);
+            y += 68 + extra;
         }
         return y + 14;
     }

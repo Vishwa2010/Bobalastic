@@ -52,8 +52,10 @@ public class SalesAnalytics {
                 for (String flavor : item.getFlavors()) {
                     addCount(flavorCounts, flavor, item.getQuantity());
                 }
-                if (item.getTopping().length() > 0 && !item.getTopping().equals("No topping")) {
-                    addCount(toppingCounts, item.getTopping(), item.getQuantity());
+                if (MenuItem.countToppings(item.getTopping()) > 0) {
+                    for (String topping : item.getTopping().split(", ")) {
+                        addCount(toppingCounts, topping, item.getQuantity());
+                    }
                 }
             }
         }

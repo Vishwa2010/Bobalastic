@@ -10,6 +10,8 @@ import java.util.ArrayList;
  * The top of the home page: one featured drink up front with the others circling it on an orbit.
  * The background takes on the front drink's color. It moves based on elapsed time inside draw,
  * so the home page's Timer is what drives it.
+ * The drinks are kept in a circular doubly linked list: the last drink's next is the first drink and
+ * the first drink's previous is the last, so turning the ring is just following next or previous.
  */
 public class OrbitCarousel {
     /** Menu item name, then the two headline lines. */
@@ -27,10 +29,27 @@ public class OrbitCarousel {
     private static final double RING_Y = 404;
     private static final double RING = 380;
 
-    private ArrayList<MenuItem> items = new ArrayList<MenuItem>();
-    private ArrayList<String[]> headlines = new ArrayList<String[]>();
-    private ArrayList<Color> accents = new ArrayList<Color>();
-    private double[][] places;                       // x, y, radius of each plate as last drawn
+    /** One drink on the ring. */
+    private static class Node {
+        private final int index;                     // its spot around the ring, 0 for the first drink
+        private final MenuItem item;
+        private final String[] headline;
+        private final Color accent;
+        private double x, y, radius;                 // where its plate was last drawn
+        private Node next;
+        private Node previous;
+
+        private Node(int index, MenuItem item, String[] headline, Color accent) {
+            this.index = index;
+            this.item = item;
+            this.headline = headline;
+            this.accent = accent;
+        }
+    }
+
+    private Node head;                               // the first drink; the ring has no real end
+    private Node front;                              // the drink in front
+    private int size;
 
     private int target;                              // which drink should be in front
     private double position;                         // where the ring is now, easing toward target
@@ -43,23 +62,39 @@ public class OrbitCarousel {
         for (int i = 0; i < FEATURED.length; i++) {
             MenuItem item = menu.find(FEATURED[i][0]);
             if (item == null) continue;              // the business can remove items
-            items.add(item);
-            headlines.add(FEATURED[i]);
-            accents.add(ACCENTS[i]);
+            add(new Node(size, item, FEATURED[i], ACCENTS[i]));
         }
-        places = new double[items.size()][3];
+        front = head;
+    }
+
+    /** Adds a drink just before the head, which is the end of the ring, and ties it back to the head. */
+    private void add(Node node) {
+        if (head == null) {
+            node.next = node;
+            node.previous = node;
+            head = node;
+        } else {
+            Node last = head.previous;
+            node.previous = last;
+            node.next = head;
+            last.next = node;
+            head.previous = node;
+        }
+        size++;
     }
 
     public boolean isEmpty() {
-        return items.isEmpty();
+        return head == null;
     }
 
-    private int selectedIndex() {
-        return Math.floorMod(target, items.size());
+    private Node nodeAt(int index) {
+        Node node = head;
+        for (int i = 0; i < index; i++) node = node.next;
+        return node;
     }
 
     public MenuItem getSelected() {
-        return isEmpty() ? null : items.get(selectedIndex());
+        return isEmpty() ? null : front.item;
     }
 
     public void next() {
@@ -73,14 +108,15 @@ public class OrbitCarousel {
     private void turn(int steps) {
         if (isEmpty() || steps == 0) return;
         target += steps;
+        for (int i = 0; i < Math.abs(steps); i++) front = steps > 0 ? front.next : front.previous;
         idle = 0;
         textAge = 0;
     }
 
     /** How far drink i is from the front, going the shorter way around the ring. */
-    private double offset(int i) {
-        int n = items.size();
-        double d = (i - position) % n;
+    private double offset(Node node) {
+        int n = size;
+        double d = (node.index - position) % n;
         if (d < -n / 2.0) d += n;
         if (d >= n / 2.0) d -= n;
         return d;
@@ -110,9 +146,8 @@ public class OrbitCarousel {
     public Color color() {
         if (isEmpty()) return Theme.RED;
         int low = (int) Math.floor(position);
-        int n = items.size();
-        return BobaButton.mix(accents.get(Math.floorMod(low, n)), accents.get(Math.floorMod(low + 1, n)),
-                position - low);
+        Node from = nodeAt(Math.floorMod(low, size));
+        return BobaButton.mix(from.accent, from.next.accent, position - low);
     }
 
     private void drawBackground(Graphics2D g) {
@@ -122,27 +157,29 @@ public class OrbitCarousel {
 
     private void drawPlates(Graphics2D g) {
         // farthest first, so the front drink is drawn on top
-        ArrayList<Integer> order = new ArrayList<Integer>();
-        for (int i = 0; i < items.size(); i++) {
+        ArrayList<Node> order = new ArrayList<Node>();
+        Node node = head;
+        do {
             int at = 0;
-            while (at < order.size() && Math.abs(offset(order.get(at))) >= Math.abs(offset(i))) at++;
-            order.add(at, i);
-        }
-        for (int i : order) {
-            double d = offset(i);
+            while (at < order.size() && Math.abs(offset(order.get(at))) >= Math.abs(offset(node))) at++;
+            order.add(at, node);
+            node = node.next;
+        } while (node != head);
+        for (Node drink : order) {
+            double d = offset(drink);
             double far = Math.abs(d);
             double angle = Math.toRadians(far < 1 ? 42 * far : 42 + 28 * (far - 1));
             double x = RING_X - RING * Math.cos(angle);
             double y = RING_Y + RING * Math.sin(angle) * Math.signum(d);
             double r = far < 1 ? 188 - 126 * far : 62 - 16 * (far - 1);
-            places[i][0] = x;
-            places[i][1] = y;
-            places[i][2] = r;
-            drawPlate(g, i, x, y, r, Math.max(0, 1 - far), d);
+            drink.x = x;
+            drink.y = y;
+            drink.radius = r;
+            drawPlate(g, drink, x, y, r, Math.max(0, 1 - far), d);
         }
     }
 
-    private void drawPlate(Graphics2D g, int i, double x, double y, double r, double front, double d) {
+    private void drawPlate(Graphics2D g, Node drink, double x, double y, double r, double front, double d) {
         g.setColor(new Color(0x10, 0x10, 0x14, 6));
         for (int s = 1; s <= 7; s++) {
             double grow = r + s * (1 + r / 60);
@@ -150,16 +187,16 @@ public class OrbitCarousel {
         }
         g.setColor(Theme.WHITE);
         g.fill(new Ellipse2D.Double(x - r, y - r, r * 2, r * 2));
-        g.setColor(BobaButton.mix(accents.get(i), Color.WHITE, 0.45));
+        g.setColor(BobaButton.mix(drink.accent, Color.WHITE, 0.45));
         double inner = r * 0.86;
         g.fill(new Ellipse2D.Double(x - inner, y - inner, inner * 2, inner * 2));
 
         double height = r * (2.05 + 0.4 * front);
-        BufferedImage photo = ImageStore.sized(ImageStore.forItem(items.get(i)), height * 2);
+        BufferedImage photo = ImageStore.sized(ImageStore.forItem(drink.item), height * 2);
         double scale = height / photo.getHeight();
         double width = photo.getWidth() * scale;
-        double bob = Math.sin(clock * 1.7 + i * 1.3) * r * 0.025;
-        double lean = d * 0.09 + Math.sin(clock * 1.1 + i) * 0.012;
+        double bob = Math.sin(clock * 1.7 + drink.index * 1.3) * r * 0.025;
+        double lean = d * 0.09 + Math.sin(clock * 1.1 + drink.index) * 0.012;
         AffineTransform place = AffineTransform.getTranslateInstance(x, y + bob);
         place.rotate(lean);
         place.translate(-width / 2, -height / 2);
@@ -168,8 +205,7 @@ public class OrbitCarousel {
     }
 
     private void drawText(Graphics2D g) {
-        int i = selectedIndex();
-        MenuItem item = items.get(i);
+        MenuItem item = front.item;
         double t = Math.min(1, textAge / 0.45);
         double ease = 1 - Math.pow(1 - t, 3);
         Graphics2D text = (Graphics2D) g.create();
@@ -178,8 +214,8 @@ public class OrbitCarousel {
 
         text.setColor(Theme.WHITE);
         text.setFont(Theme.TITLE.deriveFont(38f));
-        text.drawString(headlines.get(i)[1], 66, 204);
-        String big = headlines.get(i)[2];
+        text.drawString(front.headline[1], 66, 204);
+        String big = front.headline[2];
         float size = 84f;
         text.setFont(Theme.HERO.deriveFont(size));
         while (size > 40 && text.getFontMetrics().stringWidth(big) > 440) {
@@ -206,36 +242,42 @@ public class OrbitCarousel {
 
     /** One dot per drink; the front one is a longer pill. */
     public void drawDots(Graphics2D g, int x, int y) {
-        for (int i = 0; i < items.size(); i++) {
-            boolean on = i == selectedIndex();
+        if (isEmpty()) return;
+        Node node = head;
+        do {
+            boolean on = node == front;
             g.setColor(on ? Theme.WHITE : new Color(255, 255, 255, 100));
             g.fillRoundRect(x, y, on ? 24 : 8, 8, 8, 8);
             x += on ? 34 : 18;
-        }
+            node = node.next;
+        } while (node != head);
     }
 
     /** True if this page point is on any of the drinks. */
     public boolean contains(int px, int py) {
-        return drinkAt(px, py) >= 0;
+        return drinkAt(px, py) != null;
     }
 
-    private int drinkAt(int px, int py) {
-        int found = -1;
-        for (int i = 0; i < items.size(); i++) {
-            if (Math.hypot(px - places[i][0], py - places[i][1]) <= places[i][2]) {
-                if (found < 0 || places[i][2] > places[found][2]) found = i;
+    private Node drinkAt(int px, int py) {
+        if (isEmpty()) return null;
+        Node found = null;
+        Node node = head;
+        do {
+            if (Math.hypot(px - node.x, py - node.y) <= node.radius) {
+                if (found == null || node.radius > found.radius) found = node;
             }
-        }
+            node = node.next;
+        } while (node != head);
         return found;
     }
 
     /** Returns true if the front drink was clicked. A click on a side drink brings it to the front. */
     public boolean click(int px, int py) {
-        int hit = drinkAt(px, py);
-        if (hit < 0) return false;
-        if (hit == selectedIndex()) return true;
-        int n = items.size();
-        int steps = Math.floorMod(hit - selectedIndex(), n);
+        Node hit = drinkAt(px, py);
+        if (hit == null) return false;
+        if (hit == front) return true;
+        int n = size;
+        int steps = Math.floorMod(hit.index - front.index, n);
         turn(steps > n / 2 ? steps - n : steps);
         return false;
     }

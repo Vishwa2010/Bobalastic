@@ -9,6 +9,7 @@ public abstract class CustomerPanel extends BasePanel {
     private static final int LOGO_X = 48;
     private static final int LOGO_WIDTH = 176;
 
+    protected LinkButton homeLink = new LinkButton("Home", 0, 24, Theme.WHITE);
     protected LinkButton aboutLink = new LinkButton("About", 0, 24, Theme.WHITE);
     protected LinkButton contactLink = new LinkButton("Contact", 0, 24, Theme.WHITE);
     protected LinkButton storesLink = new LinkButton("Stores", 0, 24, Theme.WHITE);
@@ -62,6 +63,7 @@ public abstract class CustomerPanel extends BasePanel {
         }
 
         orderButton.setLabel(app.getCartCount() > 0 ? "Order (" + app.getCartCount() + ")" : "Order");
+        homeLink.setActive(currentPage.equals(BobaApp.WELCOME));
         menuLink.setActive(currentPage.equals(BobaApp.MENU));
         reviewsLink.setActive(currentPage.equals(BobaApp.REVIEWS));
         contactLink.setActive(currentPage.equals(BobaApp.CONTACT));
@@ -70,7 +72,7 @@ public abstract class CustomerPanel extends BasePanel {
 
         // links are lined up from the right, so longer labels never collide
         FontMetrics fm = g.getFontMetrics(Theme.BODY_BOLD);
-        LinkButton[] links = {contactLink, reviewsLink, storesLink, menuLink, aboutLink};
+        LinkButton[] links = {contactLink, reviewsLink, storesLink, menuLink, aboutLink, homeLink};
         int right = 884;
         for (LinkButton link : links) {
             right -= fm.stringWidth(link.getLabel()) + 4;
@@ -120,6 +122,9 @@ public abstract class CustomerPanel extends BasePanel {
         if (y > HEADER) return false;
         if (x >= LOGO_X && x <= LOGO_X + LOGO_WIDTH) {
             app.show(BobaApp.WELCOME);
+        } else if (homeLink.contains(x, y)) {
+            if (currentPage.equals(BobaApp.WELCOME)) scrollTo(0);   // already home: just glide back to the top
+            else app.show(BobaApp.WELCOME);
         } else if (menuLink.contains(x, y)) {
             app.show(BobaApp.MENU);
         } else if (aboutLink.contains(x, y)) {

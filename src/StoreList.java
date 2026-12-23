@@ -8,6 +8,7 @@ import java.util.Scanner;
 /**
  * Every location, read from Images/map/stores.txt, plus search.
  * Data/store_menus.txt can list what a store does not sell, one "storeNumber|Item Name" per line.
+ * Data/store_passwords.txt holds each store's staff password as a SHA-256 hash, one "storeNumber|hash" per line.
  */
 public class StoreList {
     private static final String[][] STATES = {{"OR", "oregon"}, {"WA", "washington"}, {"CA", "california"},
@@ -15,6 +16,7 @@ public class StoreList {
 
     private ArrayList<Store> stores = new ArrayList<Store>();
     private HashMap<String, HashSet<String>> notSold = new HashMap<String, HashSet<String>>();
+    private HashMap<String, String> passwordHashes = new HashMap<String, String>();   // store number -> hash
 
     public StoreList() {
         try (InputStream in = StoreList.class.getResourceAsStream("/Images/map/stores.txt")) {
@@ -34,10 +36,32 @@ public class StoreList {
             if (!notSold.containsKey(parts[0].trim())) notSold.put(parts[0].trim(), new HashSet<String>());
             notSold.get(parts[0].trim()).add(parts[1].trim().toLowerCase());
         }
+        loadPasswords();
+    }
+
+    private void loadPasswords() {
+        for (String line : FileHelper.readLines("store_passwords.txt")) {
+            String[] parts = line.split("\\|");
+            if (parts.length == 2) passwordHashes.put(parts[0].trim(), parts[1].trim());
+        }
+    }
+
+    /** True only if this store has a password on file and the typed one matches it. */
+    public boolean checkPassword(Store store, String typed) {
+        if (store == null || !passwordHashes.containsKey(store.getNumber())) return false;
+        return passwordHashes.get(store.getNumber()).equals(PasswordUtil.hashPassword(typed));
     }
 
     public ArrayList<Store> getAll() {
         return stores;
+    }
+
+    /** The store with this number, or null if there isn't one. */
+    public Store findByNumber(String number) {
+        for (Store store : stores) {
+            if (store.getNumber().equals(number.trim())) return store;
+        }
+        return null;
     }
 
     public boolean sells(Store store, String itemName) {

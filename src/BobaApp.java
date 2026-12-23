@@ -31,6 +31,7 @@ public class BobaApp {
     private MenuManager menu = new MenuManager();
     private StoreList stores = new StoreList();
     private Store store;                // the location whose menu is being looked at
+    private Store staffStore;           // the location the signed-in staff member works at; null when nobody is signed in
     private OrderManager orders = new OrderManager();
     private ReviewManager reviews = new ReviewManager();
     private SalesAnalytics analytics = new SalesAnalytics();
@@ -138,6 +139,8 @@ public class BobaApp {
     public StoreList getStores() { return stores; }
     public Store getStore() { return store; }
     public void setStore(Store store) { this.store = store; }
+    public Store getStaffStore() { return staffStore; }
+    public void setStaffStore(Store staffStore) { this.staffStore = staffStore; }
     public OrderManager getOrders() { return orders; }
     public ReviewManager getReviews() { return reviews; }
     public SalesAnalytics getAnalytics() { return analytics; }

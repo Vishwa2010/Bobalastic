@@ -29,7 +29,9 @@ public abstract class BusinessPanel extends BasePanel {
         g.drawString("Bobablastic", 28, 32);
         g.setFont(Theme.SMALL);
         g.setColor(Theme.RED_LIGHT);
-        g.drawString("Staff side  \u00b7  " + app.getOrders().getActiveCount() + " open orders", 28, 50);
+        Store staffStore = app.getStaffStore();
+        g.drawString((staffStore == null ? "Staff side  \u00b7  " : "Staff  \u00b7  " + staffStore.getTitle() + "  \u00b7  ")
+                + app.getOrders().getActiveCount(staffStore) + " open orders", 28, 50);
         queueLink.setActive(current.equals(BobaApp.BIZ_QUEUE));
         reviewsLink.setActive(current.equals(BobaApp.BIZ_REVIEWS));
         menuLink.setActive(current.equals(BobaApp.BIZ_MENU));
@@ -53,7 +55,10 @@ public abstract class BusinessPanel extends BasePanel {
         else if (menuLink.contains(x, y)) app.show(BobaApp.BIZ_MENU);
         else if (salesLink.contains(x, y)) app.show(BobaApp.BIZ_SALES);
         else if (messagesLink.contains(x, y)) app.show(BobaApp.BIZ_MESSAGES);
-        else if (exitLink.contains(x, y)) app.show(BobaApp.WELCOME);
+        else if (exitLink.contains(x, y)) {
+            app.setStaffStore(null);                 // signing out forgets the location
+            app.show(BobaApp.WELCOME);
+        }
         return true;
     }
 }

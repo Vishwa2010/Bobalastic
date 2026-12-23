@@ -18,7 +18,7 @@ public class SalesPanel extends BusinessPanel implements MouseListener, KeyListe
 
     @Override
     public void onShow() {
-        app.getAnalytics().recalculate();
+        app.getAnalytics().setStore(app.getStaffStore());
     }
 
     @Override
@@ -29,7 +29,7 @@ public class SalesPanel extends BusinessPanel implements MouseListener, KeyListe
         // one big number, then smaller ones beside it
         g.setFont(Theme.SMALL_BOLD);
         g.setColor(Theme.MUTED);
-        g.drawString("TOTAL REVENUE (ALL ORDERS, WITH TAX AND TIPS)", 30, 112);
+        g.drawString("TOTAL REVENUE (THIS LOCATION, WITH TAX AND TIPS)", 30, 112);
         g.setFont(Theme.DISPLAY);
         g.setColor(Theme.INK);
         g.drawString(FileHelper.money(a.getTotalRevenue()), 26, 176);
@@ -40,7 +40,7 @@ public class SalesPanel extends BusinessPanel implements MouseListener, KeyListe
 
         stat(g, "ORDERS", String.valueOf(a.getOrderCount()), 520, 112);
         stat(g, "AVERAGE ORDER", FileHelper.money(a.getAverageOrder()), 690, 112);
-        stat(g, "OPEN NOW", String.valueOf(app.getOrders().getActiveCount()), 900, 112);
+        stat(g, "OPEN NOW", String.valueOf(app.getOrders().getActiveCount(app.getStaffStore())), 900, 112);
 
         drawSplit(g, a, 520, 186);
 

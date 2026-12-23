@@ -2,13 +2,15 @@ import java.util.ArrayList;
 import java.util.HashMap;
 
 /**
- * Reads Data/orders.txt and works out the numbers shown on the business dashboard.
+ * Reads Data/orders.txt and works out the numbers shown on the business dashboard,
+ * counting only the orders of the location the staff member works at.
  * Recalculated on start-up and every time an order is placed.
  */
 public class SalesAnalytics {
     private double totalRevenue;
     private double totalSales;
     private int orderCount;
+    private String storeNumber = "";             // the location being counted; nothing is counted until one is set
     private int pickupCount;
     private int deliveryCount;
     private double tipTotal;
@@ -17,6 +19,12 @@ public class SalesAnalytics {
     private HashMap<String, Integer> toppingCounts = new HashMap<String, Integer>();
 
     public SalesAnalytics() {
+        recalculate();
+    }
+
+    /** Counts only this location's orders from now on (null counts nothing), then recalculates. */
+    public void setStore(Store store) {
+        storeNumber = store == null ? "" : store.getNumber();
         recalculate();
     }
 
@@ -38,6 +46,7 @@ public class SalesAnalytics {
             } catch (RuntimeException e) {
                 continue;
             }
+            if (storeNumber.length() == 0 || !order.getStoreNumber().equals(storeNumber)) continue;
             orderCount++;
             totalRevenue += order.getTotal();
             totalSales += order.getSubtotal() - order.getDiscount();
@@ -52,10 +61,8 @@ public class SalesAnalytics {
                 for (String flavor : item.getFlavors()) {
                     addCount(flavorCounts, flavor, item.getQuantity());
                 }
-                if (MenuItem.countToppings(item.getTopping()) > 0) {
-                    for (String topping : item.getTopping().split(", ")) {
-                        addCount(toppingCounts, topping, item.getQuantity());
-                    }
+                if (item.getTopping().length() > 0 && !item.getTopping().equals("No topping")) {
+                    addCount(toppingCounts, item.getTopping(), item.getQuantity());
                 }
             }
         }

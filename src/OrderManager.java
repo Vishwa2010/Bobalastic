@@ -41,14 +41,23 @@ public class OrderManager {
         FileHelper.appendLine("orders.txt", order.toFileLine());
     }
 
-    /** Active orders from most to least important. Polls a copy so the real queue is untouched. */
-    public ArrayList<Order> getQueueInOrder() {
+    /**
+     * One location's active orders from most to least important. Polls a copy so the real queue is untouched.
+     * With no store (nobody signed in) there is nothing to show, and orders from older versions that
+     * don't say which store they were for are never shown.
+     */
+    public ArrayList<Order> getQueueInOrder(Store store) {
         PriorityQueue<Order> copy = new PriorityQueue<Order>(activeQueue);
         ArrayList<Order> sorted = new ArrayList<Order>();
         while (!copy.isEmpty()) {
-            sorted.add(copy.poll());
+            Order order = copy.poll();
+            if (isFrom(order, store)) sorted.add(order);
         }
         return sorted;
+    }
+
+    private static boolean isFrom(Order order, Store store) {
+        return store != null && order.getStoreNumber().equals(store.getNumber());
     }
 
     public Order peekNext() {
@@ -77,8 +86,13 @@ public class OrderManager {
         return result;
     }
 
-    public int getActiveCount() {
-        return activeQueue.size();
+    /** How many of one location's orders are still open. */
+    public int getActiveCount(Store store) {
+        int count = 0;
+        for (Order order : activeQueue) {
+            if (isFrom(order, store)) count++;
+        }
+        return count;
     }
 
     public void save() {

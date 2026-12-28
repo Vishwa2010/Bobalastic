@@ -42,15 +42,15 @@ Orders are served roughly first come, first served, with a head start:
 | Reliability | Memory is cleaned up automatically and many mistakes are caught before running |
 | Portability | The same program runs on Windows, macOS and Linux with Java |
 
-## 3. Limitations of the old website
+## 3. Limitations of the old website website(https://bobablastic.com/)
 
-| Limitation | New app | Screenshot to add |
-| --- | --- | --- |
-| Finding the nearest store took tedious navigation | One search box and an interactive map | [Old store list](https://bobablastic.com/allmenus/) |
-| The menu was a plain, cluttered list without product photos | Photo grid with section tabs | [Old menu](https://bobablastic.com/texas2/pickup-order/) |
-| Flavor rules were buried in descriptions | Labeled choices with a preview | Old item page |
-| Real photos appeared only on item pages | Photos appear while browsing | Old menu and item page |
-| Facebook groups often reported canceled and lost orders | Each order is saved as soon as it is placed | A real post, names removed |
+| Limitation | New app |
+| --- | --- |
+| Finding the nearest store took tedious navigation | One search box and an interactive map |
+| The menu was a plain, cluttered list without product photos | Photo grid with section tabs | 
+| Flavor rules were buried in descriptions | Labeled choices with a preview | 
+| Real photos appeared only on item pages | Photos appear while browsing | 
+| Facebook groups often reported canceled and lost orders | Each order is saved as soon as it is placed | 
 
 ## 4. How to run the program
 
@@ -261,7 +261,6 @@ Oracle. [Java SE 11 API Specification](https://docs.oracle.com/en/java/javase/11
 - [Natural Earth](https://www.naturalearthdata.com), state outlines, public domain
 - [US Census Bureau Geocoder](https://geocoding.geo.census.gov) and [Nominatim](https://nominatim.org)
 - Bobablastic [store list](https://bobablastic.com/allmenus/) and [About page](https://bobablastic.com/about)
-- Google Gemini Notebook: presentation title slide, map graphic and class diagrams
 
 ### Images
 

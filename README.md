@@ -1,96 +1,304 @@
-# Bobablastic ordering app (Java Swing)
+# Bobablastic Ordering App: README
 
-A pickup and delivery ordering app for the Bobablastic boba truck, with a customer side and a staff (business) side. It looks and behaves like a website: a home page with featured drinks on an orbit carousel and a screen of drinks that tilts flat as you scroll, a sticky top bar, mouse wheel scrolling and hover effects.
+## 1. Overview and features
 
-## How to run
+Bobablastic is a desktop pickup and delivery ordering app for the Bobablastic boba truck. Customers order without an account. Staff sign in to a password-protected side for their own location.
 
-You need Java 11 or newer (any JDK).
+### Customer features
 
-**Command line**
+- **Home page:** a rotating carousel of featured drinks, a display that tilts as you scroll with sliding rows of drinks, and a short explanation of ordering.
+- **Store finder:** search by name, city, state or zip code. An animated map flies to the store, with zoom, dragging and grouped pins, plus a backup map without internet.
+- **Menu:** sections shown as a photo grid with prices and limited-edition and out-of-stock labels.
+- **Item page:** ingredients, allergens, flavor, base, topping and quantity choices, with a color preview of the drink.
+- **Checkout:** pickup or delivery, time, note, tip and card or cash, checks for missing details and sold-out items, then a receipt.
+- **Reviews, Contact and About:** rate and filter reviews, send a message and read the brand’s story.
 
+### Staff features
+
+| Screen | What staff can do |
+| --- | --- |
+| Order queue | See ranked open orders, mark them ready or complete, copy a phone number |
+| Reviews | Read reviews from highest to lowest rating and reply |
+| Menu and stock | Set stock, mark limited editions, add and remove items |
+| Sales | View revenue, average order, pickup vs delivery and popular choices |
+| Messages | Read messages from the contact page |
+
+### How the order queue decides
+
+Orders are served roughly first come, first served, with a head start:
+
+- Up to 5 minutes for the order total ($60 or more earns the full 5).
+- 2.25 minutes for 1 item, 1.5 for 2 items and 0.75 for 3 items.
+- Orders of 8 or more items lose 1 minute.
+
+## 2. Why Java
+
+| Reason | Why it matters for this app |
+| --- | --- |
+| Concurrency | Map pieces download in the background while the app stays responsive |
+| Organization | Object-oriented programming lets drinks and food share behavior |
+| Desktop tools | Swing and 2D graphics provide windows, buttons and animation |
+| Ready-made tools | The standard library covers lists, queues, files, networking and security |
+| Reliability | Memory is cleaned up automatically and many mistakes are caught before running |
+| Portability | The same program runs on Windows, macOS and Linux with Java |
+
+## 3. Limitations of the old website
+
+| Limitation | New app | Screenshot to add |
+| --- | --- | --- |
+| Finding the nearest store took tedious navigation | One search box and an interactive map | [Old store list](https://bobablastic.com/allmenus/) |
+| The menu was a plain, cluttered list without product photos | Photo grid with section tabs | [Old menu](https://bobablastic.com/texas2/pickup-order/) |
+| Flavor rules were buried in descriptions | Labeled choices with a preview | Old item page |
+| Real photos appeared only on item pages | Photos appear while browsing | Old menu and item page |
+| Facebook groups often reported canceled and lost orders | Each order is saved as soon as it is placed | A real post, names removed |
+
+## 4. How to run the program
+
+You need Java 11 or newer. Unzip the project folder first.
+
+- **Command line:** open a terminal in the `src` folder, run `javac *.java`, then `java Main`.
+- **IntelliJ IDEA:** open the project folder, mark `src` as Sources Root and run `Main`.
+- **Visual Studio Code:** install the Java extension pack, open the folder, open `Main` and press Run.
+
+Internet is needed only for the detailed live map.
+
+## 5. How to operate the program
+
+### Placing an order
+
+1. Press **Order** on the home page.
+2. Search for a store, pick it and open its menu.
+3. Choose a section and click an item.
+4. Pick flavors, toppings and quantity, then add it to the cart. The first topping is included and each extra one costs $0.75.
+5. Press **Order** to check out.
+6. Enter your name and a 10-digit phone number.
+7. Choose pickup (free, about 10–15 minutes) or delivery ($4.99, about 35–45 minutes, full address required).
+8. Choose a time, tip and payment type, then place the order. Sales tax is 8.25%.
+
+### Keyboard and mouse
+
+| Control | Action |
+| --- | --- |
+| Enter | Go to the first store search match |
+| Up / Down | Move through store results or the staff queue |
+| Left / Right | Change menu section or featured drink |
+| + / − | Change item quantity |
+| Esc | Leave an item page or reset the store search |
+| Tab | Move to the next box |
+| Mouse wheel | Scroll, or zoom over the map |
+
+### Staff side
+
+1. Scroll to the bottom of the home page and press **Staff side**.
+2. Enter your store number and that store’s password.
+3. Use the top bar to move between screens.
+4. Press **Leave staff side** when finished.
+
+Each store sees only its own orders and sales.
+
+## 6. Flowcharts
+
+### Choosing a side
+
+```mermaid
+flowchart TD
+  A([Open the app]) --> B{Who are you?}
+  B -- Customer --> C[Home page]
+  C --> D[Order, stores, reviews, contact or about]
+  B -- Staff --> E[Sign in]
+  E --> F[Order queue, reviews, menu, sales or messages]
 ```
-cd src
-javac *.java
-java Main
+
+### Deciding what to make next
+
+```mermaid
+flowchart TD
+  A([New order]) --> B[Head start for total, up to 5 minutes]
+  B --> C{How many items?}
+  C -- 1 to 3 --> D[Add 0.75 to 2.25 minutes]
+  C -- 4 to 7 --> E[No change]
+  C -- 8 or more --> F[Take away 1 minute]
+  D --> G[Subtract head start from arrival time]
+  E --> G
+  F --> G
+  G --> H[Join the queue]
+  H --> I([Earliest adjusted time is made first])
 ```
 
-**IntelliJ IDEA**: File > Open, pick the `Bobablastic` folder, mark `src` as Sources Root if it isn't already, then run `Main`. The app finds `src/Data` on its own.
+### Placing an order
 
-**VS Code**: open the `Bobablastic` folder with the Java extension pack installed and press Run above `main` in `Main.java`.
+```mermaid
+flowchart TD
+  A([Start]) --> B[Find store]
+  B --> C[Browse menu]
+  C --> D[Customize item]
+  D --> E{Add more?}
+  E -- Yes --> C
+  E -- No --> F[Enter details]
+  F --> G{All valid and in stock?}
+  G -- No --> H[Fix the problem]
+  H --> F
+  G -- Yes --> I[Lower stock and save order]
+  I --> J([Show receipt])
+```
 
-## Try it
+### Handling an order (staff)
 
-* Ordering needs no account. Press **Order**, pick a location, add items, then give a name and phone number at checkout. Choose pickup or delivery, a time, a tip, and card or cash (paid when you get it).
-* Staff side: scroll to the bottom of the home page, press **Staff side** and enter the passcode `boba2016`.
-* Corn Sticks starts at 0 stock so you can see the out-of-stock alert. Set it back up from Menu & stock.
-* To start fresh, empty `orders.txt`, `reviews.txt` and `messages.txt` in `src/Data`. Keep `menu.txt` and `stock.txt`.
+```mermaid
+flowchart TD
+  A([Order appears in queue]) --> B[Make the order]
+  B --> C{Mark it ready first?}
+  C -- Yes --> D[Mark ready]
+  D --> E[Complete and remove]
+  C -- No --> E
+  E --> F([Order completed])
+```
 
-## Where each requirement lives
+### Staff sign-in
 
-| Requirement | Where |
-|---|---|
-| Store finder | `StoresPanel` searches `StoreList` (58 `Store` objects from `Images/map/stores.txt`); `StoreMap` draws the map; "Order here" picks that location for the menu and checkout |
-| Web map | `MapTiles` downloads OpenFreeMap data (needs internet, no key, kept in the temp folder), `VectorData` reads it, and it is painted in the Positron style; without it `StoreMap` draws the streets itself |
-| Store phone numbers | `Store.getPhone()`: a made-up 555-01xx number for each location (reserved for fiction, so it rings nobody), shown on the store card, menu, checkout, receipt and contact page; `StoreBanner` draws the location card |
-| Ordering without an account | `BobaApp.order` opens the location picker or `CheckoutPanel`, which asks for name, phone, pickup or delivery, time, note, tip and payment type |
-| CardLayout with all panels | `BobaApp` (`CardLayout cards`, `JPanel container`, `cards.show(container, name)`) |
-| Web-style scrolling and hover | `BasePanel` (`MouseWheelListener`, `MouseMotionListener`) |
-| Scroll-driven 3D tilt and entrance animations | `TiltShowcase` (tilt), `BasePanel.reveal` / `appear` (rise and fade), spring scrolling in `BasePanel.step` |
-| Featured drinks carousel | `OrbitCarousel` (arrows, arrow keys, or click a side drink) |
-| Custom button from Rectangle + MouseListener | `BobaButton`, with subclasses `ChipButton` and `LinkButton` (overriding `draw`) |
-| Custom text input with KeyListener | `TextBox`, `PasswordBox` (overrides `getShownText`) |
-| MouseListener / KeyListener in each panel | every `*Panel` class `implements MouseListener, KeyListener` |
-| FileWriter try-with-resources | `FileHelper.writeLines` (all saving goes through it) |
-| Inheritance | `MenuItem` > `Drink`, `FoodItem`; `Fulfillment` > `PickupFulfillment`, `DeliveryFulfillment`; `BasePanel` > `CustomerPanel`/`BusinessPanel` > screens (the home page is a `CustomerPanel`); `BobaButton` > `ChipButton`, `LinkButton`; `TextBox` > `PasswordBox` |
-| Encapsulation | private fields with getters/setters in every model class |
-| Overloading | constructors of `CartItem`, `Drink`, `FoodItem`, `BobaButton`, `TextBox`, `Review`; `MenuItem.getUnitPrice()` and `getUnitPrice(flavors)`; `BobaButton.contains(x, y)` and `contains(Point)` |
-| Overriding | `getTypeCode`, `getMenuNote`, `getUnitPrice`, `toFileLine`, `draw`, `getFee`, `onShow`, `onHide`, `drawScreen`, `drawOverlay`, `paint`, `addNotify`, `toString` |
-| PriorityQueue + Comparable | `OrderManager`, `Order.compareTo` (see below) |
-| TreeMap of reviews, highest first | `ReviewManager` (`TreeMap<Integer, ArrayList<Review>>` with `Collections.reverseOrder()`) |
-`TiltShowcase` |
-| javax.swing.Timer inside the welcome screen | `WelcomePanel` implements `ActionListener`; positions update inside paint. `BasePanel` has a second short-lived timer for scroll easing |
-| SHA-256 password hashing | `PasswordUtil.hashPassword`, used by the staff passcode screen `LoginPanel` |
-| Flavor photo preview | `FlavorPreview` |
-| Sales analytics from orders.txt | `SalesAnalytics`, shown in `SalesPanel` |
+```mermaid
+flowchart TD
+  A([Enter store number and password]) --> B[Hash the password with SHA-256]
+  B --> C{Matches saved hash?}
+  C -- Yes --> D([Open order queue])
+  C -- No --> E[Show error]
+  E --> A
+```
 
-### How orders are prioritized (`Order.compareTo`)
+### Loading the map
 
-Orders are first come, first served, but each one gets a boost of a few minutes:
+```mermaid
+flowchart TD
+  A([Pick a store]) --> B{Area already saved?}
+  B -- Yes --> C[Read saved pieces]
+  B -- No --> D{Internet available?}
+  D -- Yes --> E[Download from OpenFreeMap and keep a copy]
+  D -- No --> F[Draw the backup map]
+  C --> G([Show map])
+  E --> G
+  F --> G
+```
 
-* up to 5 minutes for the order total (a $60 order gets the full 5),
-* 0.75 minutes for each item under 4 (a 1-item order gets 2.25), since small orders are quick to finish,
-* minus 1 minute for orders of 8 or more items, so one huge order doesn't hold up several quick ones.
+### Loading a text file
 
-The queue sorts by `minute placed - boost`, and ties go to the lower order number. Because the boost is fixed when the order is placed, the order of the queue never changes on its own.
+```mermaid
+flowchart TD
+  A([Open file]) --> B{Another line?}
+  B -- No --> C([Data ready in memory])
+  B -- Yes --> D{Blank or comment?}
+  D -- Yes --> B
+  D -- No --> E[Split at separators]
+  E --> F[Build a record and add to list]
+  F --> B
+```
 
-### Why each collection was picked
+### How the parts connect
 
-* `ArrayList` for the menu, cart and order history: they're read by index while drawing and mostly added to at the end.
-* `HashMap` for menu lookup by name: constant-time lookup when subtracting stock.
-* Plain arrays for fixed lists (menu sections, toppings, tip rates).
-* `PriorityQueue` for open orders and `TreeMap` for reviews, as required.
-* No `LinkedList` or `Set`: nothing in the app removes from the middle of a long list or needs duplicate checks that a map doesn't already cover.
+```mermaid
+flowchart TD
+  A[Customer screens] --> C[Menu, orders, stores, reviews, messages and sales]
+  B[Staff screens] --> C
+  C <--> D[(Text files)]
+  A --> E[Map]
+  E --> F[(OpenFreeMap)]
+```
 
-## Data files (`src/Data`)
+## 7. Text files and how data is brought in
 
-| File | Holds |
-|---|---|
-| `menu.txt` | every item, its section, price, description, ingredients, allergens, photo, limited-edition flag and flavor rules |
-| `stock.txt` | `item name|count` |
-| `orders.txt` | every order with name, phone, store number, time and note, pickup/delivery, address, fee, subtotal, tax, tip, total and each item's options |
-| `store_menus.txt` (optional) | items a store does not sell, one `storeNumber|Item Name` per line, for example `19|Churros` |
-| `messages.txt` | contact page messages: `time|name|email|message`, read on the staff Messages screen |
-| `reviews.txt` | rating, text and the staff reply |
+The app uses plain text files instead of a database. Each line is one record, with fields usually separated by the `|` symbol.
 
-All of them are read when the app starts and rewritten whenever something changes.
+| File (in src/Data) | One line holds |
+| --- | --- |
+| menu.txt | One item: type, section, price, description, ingredients, allergens, photo and choices |
+| stock.txt | Item name and count |
+| orders.txt | Order number, customer, time, status, pickup or delivery, totals and items |
+| reviews.txt | Number, name, rating, time, review and reply |
+| messages.txt | Time, name, email and message |
+| store\_passwords.txt | Store number and password hash |
+| store\_menus.txt (optional) | Store number and an item that store does not sell |
 
-## Images (`src/Images`)
+### Loading
 
-All product photos and the logo were downloaded from the Bobablastic Texas pickup-order site. `src/Images/SOURCES.txt` lists the source URL for every file.
+1. Open the file and read it one line at a time.
+2. Skip blank lines and lines starting with `#`.
+3. Split the line at each separator.
+4. Turn text into values, such as a price into a number.
+5. Build a record and add it to a list in memory.
 
-## Fonts (`src/Fonts`)
+For example, `Hot Drink|20` in stock.txt becomes the item Hot Drink with a stock of 20. A missing data file is treated as empty, and an unreadable order line is skipped.
 
-Figtree, under the SIL Open Font License (`OFL.txt`), from https://github.com/erikdkennedy/figtree
+### Saving
 
-## Things to check before you submit
+Changes are written back to the file, which is closed automatically. Separator symbols typed by users are replaced so they cannot break a record. Do not edit these files while the program is running.
 
+## 8. Password hashing
+
+Each store has its own staff password, and the password itself is never saved. The app runs it through SHA-256, which produces a fixed 64-character code called a hash.
+
+- **Creating:** the hash is saved beside the store number.
+- **Signing in:** the typed password is hashed and compared with the saved hash. A match grants access.
+- **One-way:** this is hashing, not encryption, so there is no key to reverse it.
+
+The hashes are not salted. Adding a salt, using a slower method such as PBKDF2 and limiting sign-in attempts would improve security.
+
+## 9. Citations
+
+### Libraries
+
+Only the Java standard library is used: javax.swing, javax.imageio, java.awt, java.awt.event, java.awt.geom, java.awt.image, java.awt.datatransfer, java.io, java.nio, java.net, java.security, java.text, java.util, java.util.concurrent, java.util.regex, java.util.zip and java.lang.
+
+Oracle. [Java SE 11 API Specification](https://docs.oracle.com/en/java/javase/11/docs/api/).
+
+### Fonts
+
+- The Figtree Project Authors (2022). [Figtree](https://github.com/erikdkennedy/figtree). SIL Open Font License 1.1.
+- SansSerif, built into Java, as a fallback.
+
+### Map data, text and graphics
+
+- [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL
+- [OpenFreeMap](https://openfreemap.org) and [OpenMapTiles](https://openmaptiles.org)
+- [Natural Earth](https://www.naturalearthdata.com), state outlines, public domain
+- [US Census Bureau Geocoder](https://geocoding.geo.census.gov) and [Nominatim](https://nominatim.org)
+- Bobablastic [store list](https://bobablastic.com/allmenus/) and [About page](https://bobablastic.com/about)
+- Google Gemini Notebook: presentation title slide, map graphic and class diagrams
+
+### Images
+
+Product photos and logo are from [Bobablastic’s Texas pickup-order site](https://bobablastic.com/texas2/pickup-order/), resized to at most 700 px and saved as PNG.
+
+| File | Original |
+| --- | --- |
+| hot-drink.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/hot-drink.jpg) |
+| iced-creamy-tea.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/iced-creamy-tea.jpg) |
+| iced-tea.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/iced-tea.jpg) |
+| arnold-palmer.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/arnold-palmer.png) |
+| brown-sugar-milk-tea.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/brown-sugar-milk-tea.png) |
+| earth-milk-tea.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/Earth-Milk-Tea-1.png) |
+| butterfly-strawberry-milk.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2025/04/Butterfly-Strawberry-Milk.jpg) |
+| butterfly-mango-lemonade.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2025/04/Butterfly-Mango-Lemonade.jpg) |
+| blended-tea.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/blended-drink.jpg) |
+| mocha-frappe.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2025/04/Mocha-Frappe.jpg) |
+| caramel-frappe.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2025/04/Caramel-Frappe.jpg) |
+| cookie-vanilla.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2025/04/Cookie-Vanilla.jpg) |
+| strawberry-chamoy.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/strawberry-chamoy.png) |
+| mango-chamoy.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/mango-chamoy.png) |
+| creamsicle.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/creamsicle.png) |
+| ice-cream-float.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/ice-cream-float.png) |
+| cheesy-dog.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/cheesydog-2.png) |
+| chili-cheese-dog.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/chili-cheese-dog.png) |
+| cheesy-fries.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/cheesy-fries.png) |
+| chili-cheese-fries.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/chili-cheese-fries.png) |
+| cheesy-nachos.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/cheesy-nachos.png) |
+| chili-cheese-nachos.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/chili-cheese-nachos.png) |
+| tofu-poke-bowl.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/tofu-poke-salad.png) |
+| tuna-poke-bowl.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/tuna-poke-salad.png) |
+| spam-musubi.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/spam-scaled.jpg) |
+| corn-sticks.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/corn-sticks.png) |
+| avocado-smoothie-bowl.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/avocado-smoothie-bowl.jpeg) |
+| strawberry-smoothie-bowl.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/strawberry-smoothie-bowl.jpeg) |
+| banana-dippers.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/banana-dippers.png) |
+| cheesecake-dippers.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/cheesecake.png) |
+| churros.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/churros.jpg) |
+| churros-ice-cream.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2025/04/churro-sundae.png) |
+| logo.png | [Source](https://bobablastic.com/texas2/wp-content/uploads/sites/110/2024/09/Name-White-2-e1569366709859.png) |

@@ -42,7 +42,8 @@ Orders are served roughly first come, first served, with a head start:
 | Reliability | Memory is cleaned up automatically and many mistakes are caught before running |
 | Portability | The same program runs on Windows, macOS and Linux with Java |
 
-## 3. Limitations of the old website website(https://bobablastic.com/)
+## 3. Limitations of the old website website
+(https://bobablastic.com/)
 
 | Limitation | New app |
 | --- | --- |

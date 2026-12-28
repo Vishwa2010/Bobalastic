@@ -61,8 +61,11 @@ public class SalesAnalytics {
                 for (String flavor : item.getFlavors()) {
                     addCount(flavorCounts, flavor, item.getQuantity());
                 }
+                // a drink can have several toppings ("Tapioca boba, Lychee jelly"), so count each one
                 if (item.getTopping().length() > 0 && !item.getTopping().equals("No topping")) {
-                    addCount(toppingCounts, item.getTopping(), item.getQuantity());
+                    for (String topping : item.getTopping().split(", ")) {
+                        addCount(toppingCounts, topping, item.getQuantity());
+                    }
                 }
             }
         }

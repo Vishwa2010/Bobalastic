@@ -31,6 +31,8 @@ public class ReviewDeskPanel extends BusinessPanel implements MouseListener, Key
     public void onShow() {
         sorted = app.getReviews().getSorted();
         index = Math.min(index, Math.max(0, sorted.size() - 1));
+        Review fromAlert = app.takeReviewToOpen();     // sent here by a "needs a reply" alert
+        if (fromAlert != null && sorted.contains(fromAlert)) index = sorted.indexOf(fromAlert);
         loadResponse();
     }
 

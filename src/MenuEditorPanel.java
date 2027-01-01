@@ -58,6 +58,12 @@ public class MenuEditorPanel extends BusinessPanel implements MouseListener, Key
         if (selected == null || !app.getMenu().getItems().contains(selected)) {
             selected = app.getMenu().getItems().size() > 0 ? app.getMenu().getItems().get(0) : null;
         }
+        MenuItem fromAlert = app.takeItemToEdit();     // sent here by a low-stock alert
+        if (fromAlert != null && app.getMenu().getItems().contains(fromAlert)) {
+            selected = fromAlert;
+            page = app.getMenu().getItems().indexOf(fromAlert) / PER_PAGE;
+            stockBox.clear();
+        }
         message = "";
         confirmRemove = false;
     }

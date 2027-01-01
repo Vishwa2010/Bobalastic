@@ -23,7 +23,7 @@ public class FileHelper {
         if (!file.exists()) {
             return lines;
         }
-        try (Scanner scanner = new Scanner(file)) {
+        try (Scanner scanner = new Scanner(file, "UTF-8")) {   // UTF-8 so names like Frappé read the same on every computer
             while (scanner.hasNextLine()) {
                 String line = scanner.nextLine();
                 if (line.trim().length() > 0 && !line.startsWith("#")) {
@@ -38,7 +38,7 @@ public class FileHelper {
 
     /** Overwrites a data file with the given lines. */
     public static void writeLines(String fileName, ArrayList<String> lines) {
-        try (FileWriter writer = new FileWriter(DATA_FOLDER + fileName)) {
+        try (FileWriter writer = new FileWriter(DATA_FOLDER + fileName, java.nio.charset.StandardCharsets.UTF_8)) {
             for (String line : lines) {
                 writer.write(line + "\n");
             }

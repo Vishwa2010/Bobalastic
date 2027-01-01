@@ -1,5 +1,6 @@
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.PriorityQueue;
 
 /**
  * Loads the menu from Data/menu.txt and stock counts from Data/stock.txt, and saves changes back.
@@ -10,6 +11,9 @@ public class MenuManager {
     /** Fixed list of menu sections, so a plain array is enough. */
     public static final String[] SECTIONS = {"Teas", "Specialty", "Blended", "Treats", "Hot Dogs",
             "Fries & Nachos", "Bowls & Bites", "Smoothie Bowls", "Dippers & Churros"};
+
+    /** An item is flagged on the staff Alerts screen when this many or fewer are left. */
+    public static final int LOW_STOCK = 5;
 
     private ArrayList<MenuItem> items = new ArrayList<MenuItem>();
     private HashMap<String, MenuItem> byName = new HashMap<String, MenuItem>();
@@ -66,6 +70,22 @@ public class MenuManager {
 
     public boolean nameTaken(String name) {
         return byName.containsKey(name);
+    }
+
+    /**
+     * Items with LOW_STOCK or fewer left, emptiest first. Every low item goes into a PriorityQueue
+     * (ordered by StockAlert.compareTo) and is polled back out, so the most urgent comes out first.
+     */
+    public ArrayList<StockAlert> getLowStock() {
+        PriorityQueue<StockAlert> queue = new PriorityQueue<StockAlert>();
+        for (MenuItem item : items) {
+            if (item.getStock() <= LOW_STOCK) queue.add(new StockAlert(item));
+        }
+        ArrayList<StockAlert> sorted = new ArrayList<StockAlert>();
+        while (!queue.isEmpty()) {
+            sorted.add(queue.poll());
+        }
+        return sorted;
     }
 
     public MenuItem find(String name) {

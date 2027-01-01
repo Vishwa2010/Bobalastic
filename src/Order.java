@@ -3,7 +3,7 @@ import java.util.ArrayList;
 import java.util.Date;
 
 /**
- * A placed order. Orders sit in a PriorityQueue on the business side, so this class
+ * A placed order. Orders sit in a RedBlackTree on the business side, so this class
  * implements Comparable with a compareTo that weighs time placed, total price and item count.
  */
 public class Order implements Comparable<Order> {

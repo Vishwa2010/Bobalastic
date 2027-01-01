@@ -1,4 +1,5 @@
 import java.util.ArrayList;
+import java.util.PriorityQueue;
 import java.util.Collections;
 import java.util.TreeMap;
 
@@ -47,6 +48,24 @@ public class ReviewManager {
             }
         }
         return result;
+    }
+
+    /**
+     * Reviews with no reply yet. They go into a PriorityQueue (ordered by ReplyAlert.compareTo), so the
+     * lowest star rating comes out first, and the oldest review first among the same rating.
+     */
+    public ArrayList<ReplyAlert> getNeedingReply() {
+        PriorityQueue<ReplyAlert> queue = new PriorityQueue<ReplyAlert>();
+        for (Integer rating : reviewsByRating.keySet()) {
+            for (Review review : reviewsByRating.get(rating)) {
+                if (!review.hasResponse()) queue.add(new ReplyAlert(review));
+            }
+        }
+        ArrayList<ReplyAlert> sorted = new ArrayList<ReplyAlert>();
+        while (!queue.isEmpty()) {
+            sorted.add(queue.poll());
+        }
+        return sorted;
     }
 
     public int countFor(int rating) {

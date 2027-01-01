@@ -23,6 +23,7 @@ public class BobaApp {
     public static final String BIZ_REVIEWS = "BIZ_REVIEWS";
     public static final String BIZ_MENU = "BIZ_MENU";
     public static final String BIZ_SALES = "BIZ_SALES";
+    public static final String BIZ_ALERTS = "BIZ_ALERTS";
 
     private CardLayout cards = new CardLayout();
     private JPanel container = new JPanel(cards);
@@ -41,6 +42,8 @@ public class BobaApp {
     private MenuItem selectedItem;
     private BasePanel current;
     private Order lastOrder;
+    private MenuItem itemToEdit;       // set when an alert sends staff to the menu editor
+    private Review reviewToOpen;       // set when an alert sends staff to the review desk
 
     public BobaApp() {
         addScreen(new WelcomePanel(this), WELCOME);
@@ -58,6 +61,7 @@ public class BobaApp {
         addScreen(new ReviewDeskPanel(this), BIZ_REVIEWS);
         addScreen(new MenuEditorPanel(this), BIZ_MENU);
         addScreen(new SalesPanel(this), BIZ_SALES);
+        addScreen(new AlertsPanel(this), BIZ_ALERTS);
 
         JFrame frame = new JFrame("Bobablastic");
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
@@ -144,8 +148,4 @@ public class BobaApp {
     public OrderManager getOrders() { return orders; }
     public ReviewManager getReviews() { return reviews; }
     public SalesAnalytics getAnalytics() { return analytics; }
-    public ArrayList<CartItem> getCart() { return cart; }
-    public MenuItem getSelectedItem() { return selectedItem; }
-    public Order getLastOrder() { return lastOrder; }
-    public void setLastOrder(Order order) { lastOrder = order; }
-}
+ 

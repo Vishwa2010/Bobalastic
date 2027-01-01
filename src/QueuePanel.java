@@ -6,7 +6,7 @@ import java.awt.event.MouseEvent;
 import java.awt.event.MouseListener;
 import java.util.ArrayList;
 
-/** Business side: open orders from the PriorityQueue, most important at the top. */
+/** Business side: open orders from the red-black tree, most important at the top. */
 public class QueuePanel extends BusinessPanel implements MouseListener, KeyListener {
     private static final int PER_PAGE = 8;
     private ArrayList<Order> queue = new ArrayList<Order>();

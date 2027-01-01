@@ -1,12 +1,13 @@
 import java.util.ArrayList;
-import java.util.PriorityQueue;
 
 /**
  * Keeps every order in an ArrayList (history, read in order for receipts and analytics)
- * and the orders still being worked on in a PriorityQueue ordered by Order.compareTo.
+ * and the orders still being worked on in a RedBlackTree ordered by Order.compareTo.
+ * The tree keeps the open orders sorted at all times, finds the next order to make in
+ * O(log n), and can take any one order out in O(log n) when it is completed.
  */
 public class OrderManager {
-    private PriorityQueue<Order> activeQueue = new PriorityQueue<Order>();
+    private RedBlackTree<Order> activeOrders = new RedBlackTree<Order>();
     private ArrayList<Order> allOrders = new ArrayList<Order>();
     private int nextId = 1001;
 
@@ -15,14 +16,14 @@ public class OrderManager {
     }
 
     public void load() {
-        activeQueue.clear();
+        activeOrders.clear();
         allOrders.clear();
         for (String line : FileHelper.readLines("orders.txt")) {
             try {
                 Order order = Order.fromFileLine(line);
                 allOrders.add(order);
                 if (!order.getStatus().equals("COMPLETED")) {
-                    activeQueue.add(order);
+                    activeOrders.insert(order);
                 }
                 nextId = Math.max(nextId, order.getId() + 1);
             } catch (RuntimeException e) {
@@ -37,20 +38,19 @@ public class OrderManager {
 
     public void placeOrder(Order order) {
         allOrders.add(order);
-        activeQueue.add(order);
+        activeOrders.insert(order);
         FileHelper.appendLine("orders.txt", order.toFileLine());
     }
 
     /**
-     * One location's active orders from most to least important. Polls a copy so the real queue is untouched.
+     * One location's active orders from most to least important. The tree is already sorted, so this
+     * just walks it from the smallest key up (nothing is copied or taken out).
      * With no store (nobody signed in) there is nothing to show, and orders from older versions that
      * don't say which store they were for are never shown.
      */
     public ArrayList<Order> getQueueInOrder(Store store) {
-        PriorityQueue<Order> copy = new PriorityQueue<Order>(activeQueue);
         ArrayList<Order> sorted = new ArrayList<Order>();
-        while (!copy.isEmpty()) {
-            Order order = copy.poll();
+        for (Order order : activeOrders) {
             if (isFrom(order, store)) sorted.add(order);
         }
         return sorted;
@@ -61,7 +61,7 @@ public class OrderManager {
     }
 
     public Order peekNext() {
-        return activeQueue.peek();
+        return activeOrders.first();
     }
 
     public void markReady(Order order) {
@@ -71,7 +71,7 @@ public class OrderManager {
 
     /** Takes a finished order out of the queue. It stays in orders.txt for history and analytics. */
     public void complete(Order order) {
-        activeQueue.remove(order);
+        activeOrders.remove(order);   // O(log n); the order's key doesn't change, so the tree can find it
         order.setStatus("COMPLETED");
         save();
     }
@@ -89,7 +89,7 @@ public class OrderManager {
     /** How many of one location's orders are still open. */
     public int getActiveCount(Store store) {
         int count = 0;
-        for (Order order : activeQueue) {
+        for (Order order : activeOrders) {
             if (isFrom(order, store)) count++;
         }
         return count;
